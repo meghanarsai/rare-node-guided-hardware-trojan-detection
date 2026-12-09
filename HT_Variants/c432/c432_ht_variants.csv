@@ -1,0 +1,11 @@
+HT_ID,Trojan_Type,Trigger,Trigger_Size,Probability,Payload_Node,Payload_Type,Payload
+HT01,Combinational,"N199,N416,N195,N185",4,1e-05,N417,BitFlip,N417 ^= 1;
+HT02,Combinational,"N416,N301,N305,N187",4,1e-05,N417,Force0,N417 = 0;
+HT03,Counter4,"N199,N416,N303,N307",4,1e-05,N417,Force1,N417 = 1;
+HT04,Counter8,"N416,N306,N307,N305",4,1e-05,N417,Invert,N417 = !N417;
+HT05,Latch,"N199,N416,N302,N193",4,1e-05,N417,BitFlip,N417 ^= 1;
+HT06,Timer,"N199,N416,N185,N189",4,1e-05,N417,Force0,N417 = 0;
+HT07,Sequential,"N199,N416,N308,N194",4,1e-05,N417,Force1,N417 = 1;
+HT08,FSM,"N199,N416,N308,N189",4,1e-05,N417,Invert,N417 = !N417;
+HT09,AlwaysOn,"N416,N303,N304,N193",4,1e-05,N417,BitFlip,N417 ^= 1;
+HT10,TimeBomb,"N416,N301,N308,N193",4,1e-05,N417,Force0,N417 = 0;
