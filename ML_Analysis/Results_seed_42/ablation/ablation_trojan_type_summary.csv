@@ -1,0 +1,49 @@
+model,ctype,mean,std
+Autoencoder,FSM,99.426,0.308
+Autoencoder,combinational,89.543,0.363
+Autoencoder,counter,100.0,0.0
+Autoencoder,latch,50.133,2.014
+Autoencoder,sequential,100.0,0.0
+Autoencoder,timer,100.0,0.0
+Balanced Random Forest,FSM,100.0,0.0
+Balanced Random Forest,combinational,97.312,0.198
+Balanced Random Forest,counter,100.0,0.0
+Balanced Random Forest,latch,87.772,1.43
+Balanced Random Forest,sequential,100.0,0.0
+Balanced Random Forest,timer,100.0,0.0
+Isolation Forest,FSM,99.989,0.016
+Isolation Forest,combinational,89.439,1.029
+Isolation Forest,counter,99.792,0.393
+Isolation Forest,latch,50.133,2.014
+Isolation Forest,sequential,100.0,0.0
+Isolation Forest,timer,100.0,0.0
+Linear SVM,FSM,99.777,0.172
+Linear SVM,combinational,95.225,3.217
+Linear SVM,counter,100.0,0.0
+Linear SVM,latch,94.269,3.901
+Linear SVM,sequential,100.0,0.0
+Linear SVM,timer,100.0,0.0
+OCSVM,FSM,99.246,0.219
+OCSVM,combinational,90.88,0.272
+OCSVM,counter,100.0,0.0
+OCSVM,latch,51.113,1.907
+OCSVM,sequential,100.0,0.0
+OCSVM,timer,100.0,0.0
+PCA-OCSVM,FSM,97.151,0.464
+PCA-OCSVM,combinational,90.875,0.279
+PCA-OCSVM,counter,100.0,0.0
+PCA-OCSVM,latch,51.07,1.933
+PCA-OCSVM,sequential,100.0,0.0
+PCA-OCSVM,timer,100.0,0.0
+Random Forest,FSM,100.0,0.0
+Random Forest,combinational,98.138,0.138
+Random Forest,counter,100.0,0.0
+Random Forest,latch,97.841,0.525
+Random Forest,sequential,100.0,0.0
+Random Forest,timer,100.0,0.0
+XGBoost,FSM,100.0,0.0
+XGBoost,combinational,98.531,0.152
+XGBoost,counter,100.0,0.0
+XGBoost,latch,99.383,0.291
+XGBoost,sequential,100.0,0.0
+XGBoost,timer,100.0,0.0

@@ -1,0 +1,961 @@
+vectors,seed,model,circuit,acc,rec
+Rare-node-guided,42,Linear SVM,c17,65.74074074074075,83.9506172839506
+Rare-node-guided,42,Linear SVM,c1908,97.22222222222221,97.89173789173789
+Rare-node-guided,42,Linear SVM,c2670,100.0,100.0
+Rare-node-guided,42,Linear SVM,c3540,100.0,100.0
+Rare-node-guided,42,Linear SVM,c432,99.90990990990991,100.0
+Rare-node-guided,42,Linear SVM,c499,100.0,100.0
+Rare-node-guided,42,Linear SVM,c5315,100.0,100.0
+Rare-node-guided,42,Linear SVM,c6288,82.26698262243286,77.30384412848868
+Rare-node-guided,42,Linear SVM,c7552,99.72972972972973,99.63963963963964
+Rare-node-guided,42,Linear SVM,c880,99.87437185929649,99.94416527079844
+Rare-node-guided,42,Random Forest,c17,95.37037037037037,98.76543209876543
+Rare-node-guided,42,Random Forest,c1908,98.67521367521368,98.34757834757835
+Rare-node-guided,42,Random Forest,c2670,100.0,100.0
+Rare-node-guided,42,Random Forest,c3540,100.0,100.0
+Rare-node-guided,42,Random Forest,c432,100.0,100.0
+Rare-node-guided,42,Random Forest,c499,100.0,100.0
+Rare-node-guided,42,Random Forest,c5315,100.0,100.0
+Rare-node-guided,42,Random Forest,c6288,92.06161137440758,93.68088467614534
+Rare-node-guided,42,Random Forest,c7552,100.0,100.0
+Rare-node-guided,42,Random Forest,c880,100.0,100.0
+Rare-node-guided,42,Balanced Random Forest,c17,96.29629629629629,98.76543209876543
+Rare-node-guided,42,Balanced Random Forest,c1908,93.67521367521367,91.62393162393163
+Rare-node-guided,42,Balanced Random Forest,c2670,100.0,100.0
+Rare-node-guided,42,Balanced Random Forest,c3540,100.0,100.0
+Rare-node-guided,42,Balanced Random Forest,c432,100.0,100.0
+Rare-node-guided,42,Balanced Random Forest,c499,100.0,100.0
+Rare-node-guided,42,Balanced Random Forest,c5315,100.0,100.0
+Rare-node-guided,42,Balanced Random Forest,c6288,91.11374407582939,90.78462348604529
+Rare-node-guided,42,Balanced Random Forest,c7552,100.0,100.0
+Rare-node-guided,42,Balanced Random Forest,c880,100.0,100.0
+Rare-node-guided,42,XGBoost,c17,99.07407407407408,100.0
+Rare-node-guided,42,XGBoost,c1908,99.57264957264957,99.65811965811966
+Rare-node-guided,42,XGBoost,c2670,100.0,100.0
+Rare-node-guided,42,XGBoost,c3540,100.0,100.0
+Rare-node-guided,42,XGBoost,c432,100.0,100.0
+Rare-node-guided,42,XGBoost,c499,100.0,100.0
+Rare-node-guided,42,XGBoost,c5315,100.0,100.0
+Rare-node-guided,42,XGBoost,c6288,93.12796208530806,94.99736703528173
+Rare-node-guided,42,XGBoost,c7552,100.0,100.0
+Rare-node-guided,42,XGBoost,c880,100.0,100.0
+Rare-node-guided,42,Isolation Forest,c17,75.0,100.0
+Rare-node-guided,42,Isolation Forest,c1908,75.0,66.66666666666666
+Rare-node-guided,42,Isolation Forest,c2670,94.95305164319248,100.0
+Rare-node-guided,42,Isolation Forest,c3540,99.95833333333334,99.94444444444444
+Rare-node-guided,42,Isolation Forest,c432,100.0,100.0
+Rare-node-guided,42,Isolation Forest,c499,100.0,100.0
+Rare-node-guided,42,Isolation Forest,c5315,98.26224328593996,100.0
+Rare-node-guided,42,Isolation Forest,c6288,75.0,66.66666666666666
+Rare-node-guided,42,Isolation Forest,c7552,95.4954954954955,100.0
+Rare-node-guided,42,Isolation Forest,c880,99.03685092127303,98.7716359575656
+Rare-node-guided,42,OCSVM,c17,75.0,100.0
+Rare-node-guided,42,OCSVM,c1908,74.65811965811966,67.2934472934473
+Rare-node-guided,42,OCSVM,c2670,99.21752738654148,100.0
+Rare-node-guided,42,OCSVM,c3540,98.29166666666667,99.05555555555556
+Rare-node-guided,42,OCSVM,c432,99.32432432432432,100.0
+Rare-node-guided,42,OCSVM,c499,98.82747068676717,100.0
+Rare-node-guided,42,OCSVM,c5315,98.18325434439178,100.0
+Rare-node-guided,42,OCSVM,c6288,75.9083728278041,69.9315429173249
+Rare-node-guided,42,OCSVM,c7552,98.06306306306305,100.0
+Rare-node-guided,42,OCSVM,c880,98.49246231155779,100.0
+Rare-node-guided,42,PCA-OCSVM,c17,75.0,100.0
+Rare-node-guided,42,PCA-OCSVM,c1908,74.65811965811966,67.2934472934473
+Rare-node-guided,42,PCA-OCSVM,c2670,99.21752738654148,100.0
+Rare-node-guided,42,PCA-OCSVM,c3540,95.95833333333333,95.94444444444444
+Rare-node-guided,42,PCA-OCSVM,c432,99.32432432432432,100.0
+Rare-node-guided,42,PCA-OCSVM,c499,98.82747068676717,100.0
+Rare-node-guided,42,PCA-OCSVM,c5315,98.22274881516587,100.0
+Rare-node-guided,42,PCA-OCSVM,c6288,75.86887835703001,69.87888362295945
+Rare-node-guided,42,PCA-OCSVM,c7552,98.01801801801801,100.0
+Rare-node-guided,42,PCA-OCSVM,c880,98.49246231155779,100.0
+Rare-node-guided,42,Autoencoder,c17,50.0,33.33333333333333
+Rare-node-guided,42,Autoencoder,c1908,75.0,66.66666666666666
+Rare-node-guided,42,Autoencoder,c2670,100.0,100.0
+Rare-node-guided,42,Autoencoder,c3540,100.0,100.0
+Rare-node-guided,42,Autoencoder,c432,100.0,100.0
+Rare-node-guided,42,Autoencoder,c499,100.0,100.0
+Rare-node-guided,42,Autoencoder,c5315,100.0,100.0
+Rare-node-guided,42,Autoencoder,c6288,75.0,66.66666666666666
+Rare-node-guided,42,Autoencoder,c7552,100.0,100.0
+Rare-node-guided,42,Autoencoder,c880,88.31658291457286,100.0
+Rare-node-guided,43,Linear SVM,c17,60.0,53.333333333333336
+Rare-node-guided,43,Linear SVM,c1908,95.8786231884058,94.7463768115942
+Rare-node-guided,43,Linear SVM,c2670,99.85507246376811,100.0
+Rare-node-guided,43,Linear SVM,c3540,100.0,100.0
+Rare-node-guided,43,Linear SVM,c432,100.0,100.0
+Rare-node-guided,43,Linear SVM,c499,99.90530303030303,100.0
+Rare-node-guided,43,Linear SVM,c5315,99.8798076923077,100.0
+Rare-node-guided,43,Linear SVM,c6288,77.62923351158645,70.35056446821153
+Rare-node-guided,43,Linear SVM,c7552,99.95874587458746,99.94499449944995
+Rare-node-guided,43,Linear SVM,c880,99.84984984984985,99.94994994994994
+Rare-node-guided,43,Random Forest,c17,95.83333333333334,97.77777777777777
+Rare-node-guided,43,Random Forest,c1908,98.41485507246377,98.18840579710145
+Rare-node-guided,43,Random Forest,c2670,100.0,100.0
+Rare-node-guided,43,Random Forest,c3540,100.0,100.0
+Rare-node-guided,43,Random Forest,c432,100.0,100.0
+Rare-node-guided,43,Random Forest,c499,100.0,100.0
+Rare-node-guided,43,Random Forest,c5315,100.0,100.0
+Rare-node-guided,43,Random Forest,c6288,91.80035650623886,93.58288770053476
+Rare-node-guided,43,Random Forest,c7552,100.0,100.0
+Rare-node-guided,43,Random Forest,c880,100.0,100.0
+Rare-node-guided,43,Balanced Random Forest,c17,94.16666666666667,95.55555555555556
+Rare-node-guided,43,Balanced Random Forest,c1908,94.15760869565217,92.21014492753623
+Rare-node-guided,43,Balanced Random Forest,c2670,100.0,100.0
+Rare-node-guided,43,Balanced Random Forest,c3540,100.0,100.0
+Rare-node-guided,43,Balanced Random Forest,c432,100.0,100.0
+Rare-node-guided,43,Balanced Random Forest,c499,100.0,100.0
+Rare-node-guided,43,Balanced Random Forest,c5315,100.0,100.0
+Rare-node-guided,43,Balanced Random Forest,c6288,90.9982174688057,90.84967320261438
+Rare-node-guided,43,Balanced Random Forest,c7552,100.0,100.0
+Rare-node-guided,43,Balanced Random Forest,c880,100.0,100.0
+Rare-node-guided,43,XGBoost,c17,98.33333333333333,97.77777777777777
+Rare-node-guided,43,XGBoost,c1908,99.72826086956522,99.69806763285024
+Rare-node-guided,43,XGBoost,c2670,100.0,100.0
+Rare-node-guided,43,XGBoost,c3540,100.0,100.0
+Rare-node-guided,43,XGBoost,c432,100.0,100.0
+Rare-node-guided,43,XGBoost,c499,100.0,100.0
+Rare-node-guided,43,XGBoost,c5315,100.0,100.0
+Rare-node-guided,43,XGBoost,c6288,93.13725490196079,95.12774806892455
+Rare-node-guided,43,XGBoost,c7552,100.0,100.0
+Rare-node-guided,43,XGBoost,c880,100.0,100.0
+Rare-node-guided,43,Isolation Forest,c17,75.0,100.0
+Rare-node-guided,43,Isolation Forest,c1908,75.0,66.66666666666666
+Rare-node-guided,43,Isolation Forest,c2670,90.21739130434783,100.0
+Rare-node-guided,43,Isolation Forest,c3540,99.91319444444444,100.0
+Rare-node-guided,43,Isolation Forest,c432,100.0,100.0
+Rare-node-guided,43,Isolation Forest,c499,100.0,100.0
+Rare-node-guided,43,Isolation Forest,c5315,99.9599358974359,100.0
+Rare-node-guided,43,Isolation Forest,c6288,75.0,66.66666666666666
+Rare-node-guided,43,Isolation Forest,c7552,98.47359735973598,98.95489548954896
+Rare-node-guided,43,Isolation Forest,c880,92.15465465465465,89.53953953953953
+Rare-node-guided,43,OCSVM,c17,75.0,100.0
+Rare-node-guided,43,OCSVM,c1908,74.59239130434783,67.45169082125604
+Rare-node-guided,43,OCSVM,c2670,98.0072463768116,100.0
+Rare-node-guided,43,OCSVM,c3540,98.39409722222221,98.37962962962963
+Rare-node-guided,43,OCSVM,c432,98.9795918367347,100.0
+Rare-node-guided,43,OCSVM,c499,98.76893939393939,100.0
+Rare-node-guided,43,OCSVM,c5315,98.15705128205127,100.0
+Rare-node-guided,43,OCSVM,c6288,75.84670231729055,68.98395721925134
+Rare-node-guided,43,OCSVM,c7552,98.18481848184818,100.0
+Rare-node-guided,43,OCSVM,c880,98.57357357357357,100.0
+Rare-node-guided,43,PCA-OCSVM,c17,75.0,100.0
+Rare-node-guided,43,PCA-OCSVM,c1908,74.59239130434783,67.45169082125604
+Rare-node-guided,43,PCA-OCSVM,c2670,98.0072463768116,100.0
+Rare-node-guided,43,PCA-OCSVM,c3540,95.39930555555556,94.38657407407408
+Rare-node-guided,43,PCA-OCSVM,c432,98.9795918367347,100.0
+Rare-node-guided,43,PCA-OCSVM,c499,98.76893939393939,100.0
+Rare-node-guided,43,PCA-OCSVM,c5315,98.15705128205127,100.0
+Rare-node-guided,43,PCA-OCSVM,c6288,75.84670231729055,68.98395721925134
+Rare-node-guided,43,PCA-OCSVM,c7552,98.18481848184818,100.0
+Rare-node-guided,43,PCA-OCSVM,c880,98.57357357357357,100.0
+Rare-node-guided,43,Autoencoder,c17,50.0,33.33333333333333
+Rare-node-guided,43,Autoencoder,c1908,75.0,66.66666666666666
+Rare-node-guided,43,Autoencoder,c2670,100.0,100.0
+Rare-node-guided,43,Autoencoder,c3540,100.0,100.0
+Rare-node-guided,43,Autoencoder,c432,100.0,100.0
+Rare-node-guided,43,Autoencoder,c499,100.0,100.0
+Rare-node-guided,43,Autoencoder,c5315,100.0,100.0
+Rare-node-guided,43,Autoencoder,c6288,75.0,66.66666666666666
+Rare-node-guided,43,Autoencoder,c7552,100.0,100.0
+Rare-node-guided,43,Autoencoder,c880,87.65015015015015,100.0
+Rare-node-guided,44,Linear SVM,c17,58.333333333333336,44.44444444444444
+Rare-node-guided,44,Linear SVM,c1908,97.80701754385966,98.24561403508771
+Rare-node-guided,44,Linear SVM,c2670,100.0,100.0
+Rare-node-guided,44,Linear SVM,c3540,99.87623762376238,100.0
+Rare-node-guided,44,Linear SVM,c432,99.95519713261649,100.0
+Rare-node-guided,44,Linear SVM,c499,99.96468926553672,100.0
+Rare-node-guided,44,Linear SVM,c5315,100.0,100.0
+Rare-node-guided,44,Linear SVM,c6288,87.5,93.57298474945533
+Rare-node-guided,44,Linear SVM,c7552,100.0,100.0
+Rare-node-guided,44,Linear SVM,c880,99.72677595628416,99.75713418336369
+Rare-node-guided,44,Random Forest,c17,93.33333333333333,100.0
+Rare-node-guided,44,Random Forest,c1908,98.94736842105263,98.7719298245614
+Rare-node-guided,44,Random Forest,c2670,100.0,100.0
+Rare-node-guided,44,Random Forest,c3540,100.0,100.0
+Rare-node-guided,44,Random Forest,c432,100.0,100.0
+Rare-node-guided,44,Random Forest,c499,100.0,100.0
+Rare-node-guided,44,Random Forest,c5315,100.0,100.0
+Rare-node-guided,44,Random Forest,c6288,92.3202614379085,94.33551198257081
+Rare-node-guided,44,Random Forest,c7552,100.0,100.0
+Rare-node-guided,44,Random Forest,c880,100.0,100.0
+Rare-node-guided,44,Balanced Random Forest,c17,93.33333333333333,100.0
+Rare-node-guided,44,Balanced Random Forest,c1908,94.47368421052632,92.63157894736842
+Rare-node-guided,44,Balanced Random Forest,c2670,100.0,100.0
+Rare-node-guided,44,Balanced Random Forest,c3540,100.0,100.0
+Rare-node-guided,44,Balanced Random Forest,c432,100.0,100.0
+Rare-node-guided,44,Balanced Random Forest,c499,100.0,100.0
+Rare-node-guided,44,Balanced Random Forest,c5315,100.0,100.0
+Rare-node-guided,44,Balanced Random Forest,c6288,91.33986928104575,91.28540305010894
+Rare-node-guided,44,Balanced Random Forest,c7552,100.0,100.0
+Rare-node-guided,44,Balanced Random Forest,c880,100.0,100.0
+Rare-node-guided,44,XGBoost,c17,100.0,100.0
+Rare-node-guided,44,XGBoost,c1908,99.64912280701755,99.64912280701755
+Rare-node-guided,44,XGBoost,c2670,100.0,100.0
+Rare-node-guided,44,XGBoost,c3540,100.0,100.0
+Rare-node-guided,44,XGBoost,c432,100.0,100.0
+Rare-node-guided,44,XGBoost,c499,100.0,100.0
+Rare-node-guided,44,XGBoost,c5315,100.0,100.0
+Rare-node-guided,44,XGBoost,c6288,93.42320261437908,95.20697167755992
+Rare-node-guided,44,XGBoost,c7552,100.0,100.0
+Rare-node-guided,44,XGBoost,c880,100.0,100.0
+Rare-node-guided,44,Isolation Forest,c17,75.0,100.0
+Rare-node-guided,44,Isolation Forest,c1908,75.0,66.66666666666666
+Rare-node-guided,44,Isolation Forest,c2670,96.25,100.0
+Rare-node-guided,44,Isolation Forest,c3540,99.91749174917491,99.94499449944995
+Rare-node-guided,44,Isolation Forest,c432,100.0,100.0
+Rare-node-guided,44,Isolation Forest,c499,99.61158192090396,100.0
+Rare-node-guided,44,Isolation Forest,c5315,99.01960784313727,100.0
+Rare-node-guided,44,Isolation Forest,c6288,75.0,66.66666666666666
+Rare-node-guided,44,Isolation Forest,c7552,94.67005076142132,100.0
+Rare-node-guided,44,Isolation Forest,c880,99.08925318761385,98.78567091681846
+Rare-node-guided,44,OCSVM,c17,75.0,100.0
+Rare-node-guided,44,OCSVM,c1908,74.56140350877193,67.36842105263158
+Rare-node-guided,44,OCSVM,c2670,98.16666666666667,100.0
+Rare-node-guided,44,OCSVM,c3540,97.52475247524752,98.23982398239825
+Rare-node-guided,44,OCSVM,c432,98.9695340501792,100.0
+Rare-node-guided,44,OCSVM,c499,98.0225988700565,100.0
+Rare-node-guided,44,OCSVM,c5315,98.73366013071896,100.0
+Rare-node-guided,44,OCSVM,c6288,75.5718954248366,69.880174291939
+Rare-node-guided,44,OCSVM,c7552,98.26565143824027,100.0
+Rare-node-guided,44,OCSVM,c880,98.49726775956285,100.0
+Rare-node-guided,44,PCA-OCSVM,c17,75.0,100.0
+Rare-node-guided,44,PCA-OCSVM,c1908,74.56140350877193,67.30994152046783
+Rare-node-guided,44,PCA-OCSVM,c2670,98.20833333333333,100.0
+Rare-node-guided,44,PCA-OCSVM,c3540,94.38943894389439,94.05940594059405
+Rare-node-guided,44,PCA-OCSVM,c432,98.9695340501792,100.0
+Rare-node-guided,44,PCA-OCSVM,c499,98.0225988700565,100.0
+Rare-node-guided,44,PCA-OCSVM,c5315,98.73366013071896,100.0
+Rare-node-guided,44,PCA-OCSVM,c6288,75.5718954248366,69.880174291939
+Rare-node-guided,44,PCA-OCSVM,c7552,98.30795262267344,100.0
+Rare-node-guided,44,PCA-OCSVM,c880,98.49726775956285,100.0
+Rare-node-guided,44,Autoencoder,c17,60.0,46.666666666666664
+Rare-node-guided,44,Autoencoder,c1908,75.0,66.66666666666666
+Rare-node-guided,44,Autoencoder,c2670,100.0,100.0
+Rare-node-guided,44,Autoencoder,c3540,100.0,100.0
+Rare-node-guided,44,Autoencoder,c432,100.0,100.0
+Rare-node-guided,44,Autoencoder,c499,100.0,100.0
+Rare-node-guided,44,Autoencoder,c5315,100.0,100.0
+Rare-node-guided,44,Autoencoder,c6288,75.0,66.66666666666666
+Rare-node-guided,44,Autoencoder,c7552,100.0,100.0
+Rare-node-guided,44,Autoencoder,c880,89.07103825136612,100.0
+Rare-node-guided,45,Linear SVM,c17,58.333333333333336,51.85185185185185
+Rare-node-guided,45,Linear SVM,c1908,93.77147766323024,91.75257731958763
+Rare-node-guided,45,Linear SVM,c2670,99.8798076923077,100.0
+Rare-node-guided,45,Linear SVM,c3540,99.90892531876139,100.0
+Rare-node-guided,45,Linear SVM,c432,100.0,100.0
+Rare-node-guided,45,Linear SVM,c499,100.0,100.0
+Rare-node-guided,45,Linear SVM,c5315,100.0,100.0
+Rare-node-guided,45,Linear SVM,c6288,83.45896147403685,79.78782802903406
+Rare-node-guided,45,Linear SVM,c7552,99.96105919003115,99.94807892004154
+Rare-node-guided,45,Linear SVM,c880,99.95471014492753,100.0
+Rare-node-guided,45,Random Forest,c17,100.0,100.0
+Rare-node-guided,45,Random Forest,c1908,98.79725085910653,98.79725085910653
+Rare-node-guided,45,Random Forest,c2670,100.0,100.0
+Rare-node-guided,45,Random Forest,c3540,100.0,100.0
+Rare-node-guided,45,Random Forest,c432,100.0,100.0
+Rare-node-guided,45,Random Forest,c499,100.0,100.0
+Rare-node-guided,45,Random Forest,c5315,100.0,100.0
+Rare-node-guided,45,Random Forest,c6288,92.8391959798995,94.3606923506421
+Rare-node-guided,45,Random Forest,c7552,100.0,100.0
+Rare-node-guided,45,Random Forest,c880,100.0,100.0
+Rare-node-guided,45,Balanced Random Forest,c17,100.0,100.0
+Rare-node-guided,45,Balanced Random Forest,c1908,93.94329896907216,91.98167239404353
+Rare-node-guided,45,Balanced Random Forest,c2670,100.0,100.0
+Rare-node-guided,45,Balanced Random Forest,c3540,100.0,100.0
+Rare-node-guided,45,Balanced Random Forest,c432,100.0,100.0
+Rare-node-guided,45,Balanced Random Forest,c499,100.0,100.0
+Rare-node-guided,45,Balanced Random Forest,c5315,100.0,100.0
+Rare-node-guided,45,Balanced Random Forest,c6288,92.16917922948073,92.18313791178113
+Rare-node-guided,45,Balanced Random Forest,c7552,100.0,100.0
+Rare-node-guided,45,Balanced Random Forest,c880,100.0,100.0
+Rare-node-guided,45,XGBoost,c17,97.22222222222221,98.76543209876543
+Rare-node-guided,45,XGBoost,c1908,99.5704467353952,99.59908361970218
+Rare-node-guided,45,XGBoost,c2670,100.0,100.0
+Rare-node-guided,45,XGBoost,c3540,100.0,100.0
+Rare-node-guided,45,XGBoost,c432,100.0,100.0
+Rare-node-guided,45,XGBoost,c499,100.0,100.0
+Rare-node-guided,45,XGBoost,c5315,100.0,100.0
+Rare-node-guided,45,XGBoost,c6288,93.92797319932998,96.035734226689
+Rare-node-guided,45,XGBoost,c7552,100.0,100.0
+Rare-node-guided,45,XGBoost,c880,100.0,100.0
+Rare-node-guided,45,Isolation Forest,c17,75.0,100.0
+Rare-node-guided,45,Isolation Forest,c1908,75.0,66.66666666666666
+Rare-node-guided,45,Isolation Forest,c2670,93.91025641025641,100.0
+Rare-node-guided,45,Isolation Forest,c3540,100.0,100.0
+Rare-node-guided,45,Isolation Forest,c432,100.0,100.0
+Rare-node-guided,45,Isolation Forest,c499,100.0,100.0
+Rare-node-guided,45,Isolation Forest,c5315,99.73723723723724,100.0
+Rare-node-guided,45,Isolation Forest,c6288,75.0,66.66666666666666
+Rare-node-guided,45,Isolation Forest,c7552,94.898753894081,100.0
+Rare-node-guided,45,Isolation Forest,c880,99.81884057971014,99.7584541062802
+Rare-node-guided,45,OCSVM,c17,75.0,100.0
+Rare-node-guided,45,OCSVM,c1908,74.82817869415808,67.0103092783505
+Rare-node-guided,45,OCSVM,c2670,98.71794871794873,100.0
+Rare-node-guided,45,OCSVM,c3540,98.04189435336977,98.54280510018215
+Rare-node-guided,45,OCSVM,c432,99.18300653594771,100.0
+Rare-node-guided,45,OCSVM,c499,98.0701754385965,100.0
+Rare-node-guided,45,OCSVM,c5315,98.68618618618619,100.0
+Rare-node-guided,45,OCSVM,c6288,76.04690117252932,69.5142378559464
+Rare-node-guided,45,OCSVM,c7552,98.5202492211838,100.0
+Rare-node-guided,45,OCSVM,c880,99.04891304347827,100.0
+Rare-node-guided,45,PCA-OCSVM,c17,75.0,100.0
+Rare-node-guided,45,PCA-OCSVM,c1908,74.82817869415808,67.0103092783505
+Rare-node-guided,45,PCA-OCSVM,c2670,98.71794871794873,100.0
+Rare-node-guided,45,PCA-OCSVM,c3540,94.80874316939891,94.23193685488768
+Rare-node-guided,45,PCA-OCSVM,c432,99.18300653594771,100.0
+Rare-node-guided,45,PCA-OCSVM,c499,98.1140350877193,100.0
+Rare-node-guided,45,PCA-OCSVM,c5315,98.68618618618619,100.0
+Rare-node-guided,45,PCA-OCSVM,c6288,76.04690117252932,69.5142378559464
+Rare-node-guided,45,PCA-OCSVM,c7552,98.5202492211838,100.0
+Rare-node-guided,45,PCA-OCSVM,c880,99.04891304347827,100.0
+Rare-node-guided,45,Autoencoder,c17,59.25925925925925,45.67901234567901
+Rare-node-guided,45,Autoencoder,c1908,75.0,66.66666666666666
+Rare-node-guided,45,Autoencoder,c2670,100.0,100.0
+Rare-node-guided,45,Autoencoder,c3540,100.0,100.0
+Rare-node-guided,45,Autoencoder,c432,100.0,100.0
+Rare-node-guided,45,Autoencoder,c499,100.0,100.0
+Rare-node-guided,45,Autoencoder,c5315,100.0,100.0
+Rare-node-guided,45,Autoencoder,c6288,75.0,66.66666666666666
+Rare-node-guided,45,Autoencoder,c7552,100.0,100.0
+Rare-node-guided,45,Autoencoder,c880,90.08152173913044,100.0
+Rare-node-guided,46,Linear SVM,c17,65.27777777777779,70.37037037037037
+Rare-node-guided,46,Linear SVM,c1908,98.02631578947368,98.94736842105263
+Rare-node-guided,46,Linear SVM,c2670,100.0,100.0
+Rare-node-guided,46,Linear SVM,c3540,99.89270386266095,100.0
+Rare-node-guided,46,Linear SVM,c432,99.95567375886525,100.0
+Rare-node-guided,46,Linear SVM,c499,100.0,100.0
+Rare-node-guided,46,Linear SVM,c5315,99.87179487179488,100.0
+Rare-node-guided,46,Linear SVM,c6288,88.75786163522012,94.54926624737946
+Rare-node-guided,46,Linear SVM,c7552,100.0,100.0
+Rare-node-guided,46,Linear SVM,c880,99.75124378109453,99.94472084024324
+Rare-node-guided,46,Random Forest,c17,100.0,100.0
+Rare-node-guided,46,Random Forest,c1908,98.81578947368422,99.00584795321637
+Rare-node-guided,46,Random Forest,c2670,100.0,100.0
+Rare-node-guided,46,Random Forest,c3540,100.0,100.0
+Rare-node-guided,46,Random Forest,c432,100.0,100.0
+Rare-node-guided,46,Random Forest,c499,100.0,100.0
+Rare-node-guided,46,Random Forest,c5315,100.0,100.0
+Rare-node-guided,46,Random Forest,c6288,91.70597484276729,93.9203354297694
+Rare-node-guided,46,Random Forest,c7552,100.0,100.0
+Rare-node-guided,46,Random Forest,c880,100.0,100.0
+Rare-node-guided,46,Balanced Random Forest,c17,100.0,100.0
+Rare-node-guided,46,Balanced Random Forest,c1908,94.03508771929825,92.046783625731
+Rare-node-guided,46,Balanced Random Forest,c2670,100.0,100.0
+Rare-node-guided,46,Balanced Random Forest,c3540,100.0,100.0
+Rare-node-guided,46,Balanced Random Forest,c432,100.0,100.0
+Rare-node-guided,46,Balanced Random Forest,c499,100.0,100.0
+Rare-node-guided,46,Balanced Random Forest,c5315,100.0,100.0
+Rare-node-guided,46,Balanced Random Forest,c6288,90.40880503144653,91.0901467505241
+Rare-node-guided,46,Balanced Random Forest,c7552,100.0,100.0
+Rare-node-guided,46,Balanced Random Forest,c880,100.0,100.0
+Rare-node-guided,46,XGBoost,c17,100.0,100.0
+Rare-node-guided,46,XGBoost,c1908,99.64912280701755,99.70760233918129
+Rare-node-guided,46,XGBoost,c2670,100.0,100.0
+Rare-node-guided,46,XGBoost,c3540,100.0,100.0
+Rare-node-guided,46,XGBoost,c432,100.0,100.0
+Rare-node-guided,46,XGBoost,c499,100.0,100.0
+Rare-node-guided,46,XGBoost,c5315,100.0,100.0
+Rare-node-guided,46,XGBoost,c6288,92.49213836477988,94.81132075471697
+Rare-node-guided,46,XGBoost,c7552,100.0,100.0
+Rare-node-guided,46,XGBoost,c880,100.0,100.0
+Rare-node-guided,46,Isolation Forest,c17,75.0,100.0
+Rare-node-guided,46,Isolation Forest,c1908,75.0,66.66666666666666
+Rare-node-guided,46,Isolation Forest,c2670,96.7548076923077,100.0
+Rare-node-guided,46,Isolation Forest,c3540,100.0,100.0
+Rare-node-guided,46,Isolation Forest,c432,100.0,100.0
+Rare-node-guided,46,Isolation Forest,c499,100.0,100.0
+Rare-node-guided,46,Isolation Forest,c5315,95.42735042735043,100.0
+Rare-node-guided,46,Isolation Forest,c6288,75.23584905660378,69.49685534591194
+Rare-node-guided,46,Isolation Forest,c7552,98.25800376647834,100.0
+Rare-node-guided,46,Isolation Forest,c880,99.75124378109453,99.88944168048646
+Rare-node-guided,46,OCSVM,c17,75.0,100.0
+Rare-node-guided,46,OCSVM,c1908,74.95614035087719,67.13450292397661
+Rare-node-guided,46,OCSVM,c2670,97.67628205128204,100.0
+Rare-node-guided,46,OCSVM,c3540,97.81831187410587,98.80782069623272
+Rare-node-guided,46,OCSVM,c432,99.64539007092199,100.0
+Rare-node-guided,46,OCSVM,c499,98.90016920473774,100.0
+Rare-node-guided,46,OCSVM,c5315,99.1025641025641,100.0
+Rare-node-guided,46,OCSVM,c6288,76.13993710691824,70.23060796645703
+Rare-node-guided,46,OCSVM,c7552,98.39924670433146,100.0
+Rare-node-guided,46,OCSVM,c880,98.88059701492537,100.0
+Rare-node-guided,46,PCA-OCSVM,c17,75.0,100.0
+Rare-node-guided,46,PCA-OCSVM,c1908,74.91228070175438,67.07602339181287
+Rare-node-guided,46,PCA-OCSVM,c2670,97.75641025641025,100.0
+Rare-node-guided,46,PCA-OCSVM,c3540,95.88698140200286,96.23271340009538
+Rare-node-guided,46,PCA-OCSVM,c432,99.64539007092199,100.0
+Rare-node-guided,46,PCA-OCSVM,c499,98.90016920473774,100.0
+Rare-node-guided,46,PCA-OCSVM,c5315,99.1025641025641,100.0
+Rare-node-guided,46,PCA-OCSVM,c6288,76.10062893081762,70.17819706498952
+Rare-node-guided,46,PCA-OCSVM,c7552,98.39924670433146,100.0
+Rare-node-guided,46,PCA-OCSVM,c880,98.88059701492537,100.0
+Rare-node-guided,46,Autoencoder,c17,68.05555555555556,57.407407407407405
+Rare-node-guided,46,Autoencoder,c1908,75.0,66.66666666666666
+Rare-node-guided,46,Autoencoder,c2670,100.0,100.0
+Rare-node-guided,46,Autoencoder,c3540,100.0,100.0
+Rare-node-guided,46,Autoencoder,c432,100.0,100.0
+Rare-node-guided,46,Autoencoder,c499,100.0,100.0
+Rare-node-guided,46,Autoencoder,c5315,100.0,100.0
+Rare-node-guided,46,Autoencoder,c6288,75.0,66.66666666666666
+Rare-node-guided,46,Autoencoder,c7552,100.0,100.0
+Rare-node-guided,46,Autoencoder,c880,88.22553897180762,100.0
+Rare-node-guided,47,Linear SVM,c17,59.72222222222222,74.07407407407408
+Rare-node-guided,47,Linear SVM,c1908,96.06135986733003,95.08015478164732
+Rare-node-guided,47,Linear SVM,c2670,100.0,100.0
+Rare-node-guided,47,Linear SVM,c3540,99.8006379585327,99.73418394471027
+Rare-node-guided,47,Linear SVM,c432,100.0,100.0
+Rare-node-guided,47,Linear SVM,c499,100.0,100.0
+Rare-node-guided,47,Linear SVM,c5315,100.0,100.0
+Rare-node-guided,47,Linear SVM,c6288,86.31535947712419,95.69716775599129
+Rare-node-guided,47,Linear SVM,c7552,99.9554367201426,100.0
+Rare-node-guided,47,Linear SVM,c880,99.95682210708118,99.94242947610823
+Rare-node-guided,47,Random Forest,c17,97.22222222222221,96.29629629629629
+Rare-node-guided,47,Random Forest,c1908,98.46600331674958,98.2310668877833
+Rare-node-guided,47,Random Forest,c2670,100.0,100.0
+Rare-node-guided,47,Random Forest,c3540,100.0,100.0
+Rare-node-guided,47,Random Forest,c432,100.0,100.0
+Rare-node-guided,47,Random Forest,c499,100.0,100.0
+Rare-node-guided,47,Random Forest,c5315,100.0,100.0
+Rare-node-guided,47,Random Forest,c6288,90.80882352941177,93.4640522875817
+Rare-node-guided,47,Random Forest,c7552,100.0,100.0
+Rare-node-guided,47,Random Forest,c880,100.0,100.0
+Rare-node-guided,47,Balanced Random Forest,c17,97.22222222222221,96.29629629629629
+Rare-node-guided,47,Balanced Random Forest,c1908,92.82752902155887,90.54726368159204
+Rare-node-guided,47,Balanced Random Forest,c2670,100.0,100.0
+Rare-node-guided,47,Balanced Random Forest,c3540,100.0,100.0
+Rare-node-guided,47,Balanced Random Forest,c432,100.0,100.0
+Rare-node-guided,47,Balanced Random Forest,c499,100.0,100.0
+Rare-node-guided,47,Balanced Random Forest,c5315,100.0,100.0
+Rare-node-guided,47,Balanced Random Forest,c6288,90.31862745098039,90.9041394335512
+Rare-node-guided,47,Balanced Random Forest,c7552,100.0,100.0
+Rare-node-guided,47,Balanced Random Forest,c880,100.0,100.0
+Rare-node-guided,47,XGBoost,c17,100.0,100.0
+Rare-node-guided,47,XGBoost,c1908,99.17081260364843,99.2260917634052
+Rare-node-guided,47,XGBoost,c2670,100.0,100.0
+Rare-node-guided,47,XGBoost,c3540,100.0,100.0
+Rare-node-guided,47,XGBoost,c432,100.0,100.0
+Rare-node-guided,47,XGBoost,c499,100.0,100.0
+Rare-node-guided,47,XGBoost,c5315,100.0,100.0
+Rare-node-guided,47,XGBoost,c6288,92.93300653594771,94.880174291939
+Rare-node-guided,47,XGBoost,c7552,100.0,100.0
+Rare-node-guided,47,XGBoost,c880,100.0,100.0
+Rare-node-guided,47,Isolation Forest,c17,75.0,100.0
+Rare-node-guided,47,Isolation Forest,c1908,75.0,66.66666666666666
+Rare-node-guided,47,Isolation Forest,c2670,92.71885521885523,100.0
+Rare-node-guided,47,Isolation Forest,c3540,99.6012759170654,100.0
+Rare-node-guided,47,Isolation Forest,c432,100.0,100.0
+Rare-node-guided,47,Isolation Forest,c499,100.0,100.0
+Rare-node-guided,47,Isolation Forest,c5315,98.34205933682374,100.0
+Rare-node-guided,47,Isolation Forest,c6288,75.08169934640523,66.7755991285403
+Rare-node-guided,47,Isolation Forest,c7552,99.24242424242425,99.94058229352348
+Rare-node-guided,47,Isolation Forest,c880,99.8272884283247,100.0
+Rare-node-guided,47,OCSVM,c17,75.0,100.0
+Rare-node-guided,47,OCSVM,c1908,74.70978441127694,67.66169154228857
+Rare-node-guided,47,OCSVM,c2670,98.31649831649831,100.0
+Rare-node-guided,47,OCSVM,c3540,97.52791068580542,99.25571504518874
+Rare-node-guided,47,OCSVM,c432,99.20634920634922,100.0
+Rare-node-guided,47,OCSVM,c499,98.7991266375546,100.0
+Rare-node-guided,47,OCSVM,c5315,98.1675392670157,100.0
+Rare-node-guided,47,OCSVM,c6288,76.26633986928104,70.58823529411765
+Rare-node-guided,47,OCSVM,c7552,98.57397504456328,100.0
+Rare-node-guided,47,OCSVM,c880,98.87737478411054,100.0
+Rare-node-guided,47,PCA-OCSVM,c17,75.0,100.0
+Rare-node-guided,47,PCA-OCSVM,c1908,74.66832504145937,67.60641238253179
+Rare-node-guided,47,PCA-OCSVM,c2670,98.31649831649831,100.0
+Rare-node-guided,47,PCA-OCSVM,c3540,95.01594896331738,95.90643274853801
+Rare-node-guided,47,PCA-OCSVM,c432,99.20634920634922,100.0
+Rare-node-guided,47,PCA-OCSVM,c499,98.7991266375546,100.0
+Rare-node-guided,47,PCA-OCSVM,c5315,98.1675392670157,100.0
+Rare-node-guided,47,PCA-OCSVM,c6288,76.26633986928104,70.58823529411765
+Rare-node-guided,47,PCA-OCSVM,c7552,98.61853832442068,100.0
+Rare-node-guided,47,PCA-OCSVM,c880,98.92055267702936,100.0
+Rare-node-guided,47,Autoencoder,c17,52.77777777777778,37.03703703703704
+Rare-node-guided,47,Autoencoder,c1908,75.0,66.66666666666666
+Rare-node-guided,47,Autoencoder,c2670,100.0,100.0
+Rare-node-guided,47,Autoencoder,c3540,100.0,100.0
+Rare-node-guided,47,Autoencoder,c432,100.0,100.0
+Rare-node-guided,47,Autoencoder,c499,100.0,100.0
+Rare-node-guided,47,Autoencoder,c5315,100.0,100.0
+Rare-node-guided,47,Autoencoder,c6288,75.0,66.66666666666666
+Rare-node-guided,47,Autoencoder,c7552,100.0,100.0
+Rare-node-guided,47,Autoencoder,c880,88.86010362694302,100.0
+Random,42,Linear SVM,c17,74.07407407407408,98.76543209876543
+Random,42,Linear SVM,c1908,75.08547008547009,74.3019943019943
+Random,42,Linear SVM,c2670,99.92175273865415,100.0
+Random,42,Linear SVM,c3540,99.95833333333334,100.0
+Random,42,Linear SVM,c432,99.68468468468468,99.69969969969969
+Random,42,Linear SVM,c499,100.0,100.0
+Random,42,Linear SVM,c5315,99.28909952606635,100.0
+Random,42,Linear SVM,c6288,79.30489731437599,75.51342812006318
+Random,42,Linear SVM,c7552,99.72972972972973,100.0
+Random,42,Linear SVM,c880,99.87437185929649,99.83249581239531
+Random,42,Random Forest,c17,90.74074074074075,93.82716049382715
+Random,42,Random Forest,c1908,78.67521367521367,84.21652421652422
+Random,42,Random Forest,c2670,100.0,100.0
+Random,42,Random Forest,c3540,100.0,100.0
+Random,42,Random Forest,c432,100.0,100.0
+Random,42,Random Forest,c499,100.0,100.0
+Random,42,Random Forest,c5315,100.0,100.0
+Random,42,Random Forest,c6288,85.07109004739335,88.88888888888889
+Random,42,Random Forest,c7552,100.0,100.0
+Random,42,Random Forest,c880,100.0,100.0
+Random,42,Balanced Random Forest,c17,91.66666666666666,92.5925925925926
+Random,42,Balanced Random Forest,c1908,75.8974358974359,70.54131054131054
+Random,42,Balanced Random Forest,c2670,100.0,100.0
+Random,42,Balanced Random Forest,c3540,100.0,100.0
+Random,42,Balanced Random Forest,c432,100.0,100.0
+Random,42,Balanced Random Forest,c499,100.0,100.0
+Random,42,Balanced Random Forest,c5315,100.0,100.0
+Random,42,Balanced Random Forest,c6288,82.30647709320695,78.98894154818325
+Random,42,Balanced Random Forest,c7552,100.0,100.0
+Random,42,Balanced Random Forest,c880,100.0,100.0
+Random,42,XGBoost,c17,89.81481481481481,95.06172839506173
+Random,42,XGBoost,c1908,81.53846153846153,87.97720797720797
+Random,42,XGBoost,c2670,100.0,100.0
+Random,42,XGBoost,c3540,100.0,100.0
+Random,42,XGBoost,c432,100.0,100.0
+Random,42,XGBoost,c499,100.0,100.0
+Random,42,XGBoost,c5315,100.0,100.0
+Random,42,XGBoost,c6288,86.21642969984202,90.52132701421802
+Random,42,XGBoost,c7552,100.0,100.0
+Random,42,XGBoost,c880,100.0,100.0
+Random,42,Isolation Forest,c17,75.0,100.0
+Random,42,Isolation Forest,c1908,75.0,66.66666666666666
+Random,42,Isolation Forest,c2670,93.11424100156495,100.0
+Random,42,Isolation Forest,c3540,99.95833333333334,100.0
+Random,42,Isolation Forest,c432,39.14414414414414,18.85885885885886
+Random,42,Isolation Forest,c499,99.87437185929649,100.0
+Random,42,Isolation Forest,c5315,96.76145339652449,100.0
+Random,42,Isolation Forest,c6288,75.0,66.66666666666666
+Random,42,Isolation Forest,c7552,98.96396396396396,99.57957957957959
+Random,42,Isolation Forest,c880,96.60804020100502,95.47738693467338
+Random,42,OCSVM,c17,75.0,100.0
+Random,42,OCSVM,c1908,74.65811965811966,67.35042735042735
+Random,42,OCSVM,c2670,98.78716744913928,100.0
+Random,42,OCSVM,c3540,97.625,98.72222222222223
+Random,42,OCSVM,c432,97.2972972972973,97.71771771771772
+Random,42,OCSVM,c499,98.99497487437185,100.0
+Random,42,OCSVM,c5315,98.30173775671406,100.0
+Random,42,OCSVM,c6288,75.434439178515,69.56292785676672
+Random,42,OCSVM,c7552,98.69369369369369,100.0
+Random,42,OCSVM,c880,98.40871021775544,100.0
+Random,42,PCA-OCSVM,c17,75.0,100.0
+Random,42,PCA-OCSVM,c1908,74.65811965811966,67.35042735042735
+Random,42,PCA-OCSVM,c2670,98.78716744913928,100.0
+Random,42,PCA-OCSVM,c3540,95.66666666666667,96.11111111111111
+Random,42,PCA-OCSVM,c432,96.17117117117117,96.21621621621622
+Random,42,PCA-OCSVM,c499,98.99497487437185,100.0
+Random,42,PCA-OCSVM,c5315,98.34123222748815,100.0
+Random,42,PCA-OCSVM,c6288,75.434439178515,69.56292785676672
+Random,42,PCA-OCSVM,c7552,98.69369369369369,100.0
+Random,42,PCA-OCSVM,c880,98.49246231155779,100.0
+Random,42,Autoencoder,c17,72.22222222222221,69.1358024691358
+Random,42,Autoencoder,c1908,75.0,66.66666666666666
+Random,42,Autoencoder,c2670,100.0,100.0
+Random,42,Autoencoder,c3540,100.0,100.0
+Random,42,Autoencoder,c432,100.0,100.0
+Random,42,Autoencoder,c499,100.0,100.0
+Random,42,Autoencoder,c5315,100.0,100.0
+Random,42,Autoencoder,c6288,75.0,66.66666666666666
+Random,42,Autoencoder,c7552,100.0,100.0
+Random,42,Autoencoder,c880,88.94472361809045,100.0
+Random,43,Linear SVM,c17,56.666666666666664,48.888888888888886
+Random,43,Linear SVM,c1908,74.90942028985508,67.7536231884058
+Random,43,Linear SVM,c2670,100.0,100.0
+Random,43,Linear SVM,c3540,99.82638888888889,99.94212962962963
+Random,43,Linear SVM,c432,99.65986394557824,99.54648526077098
+Random,43,Linear SVM,c499,100.0,100.0
+Random,43,Linear SVM,c5315,100.0,100.0
+Random,43,Linear SVM,c6288,79.32263814616756,76.53000594177065
+Random,43,Linear SVM,c7552,100.0,100.0
+Random,43,Linear SVM,c880,99.88738738738738,99.84984984984985
+Random,43,Random Forest,c17,91.66666666666666,98.88888888888889
+Random,43,Random Forest,c1908,79.98188405797102,85.99033816425121
+Random,43,Random Forest,c2670,100.0,100.0
+Random,43,Random Forest,c3540,100.0,100.0
+Random,43,Random Forest,c432,100.0,100.0
+Random,43,Random Forest,c499,100.0,100.0
+Random,43,Random Forest,c5315,100.0,100.0
+Random,43,Random Forest,c6288,82.48663101604278,86.21509209744504
+Random,43,Random Forest,c7552,100.0,100.0
+Random,43,Random Forest,c880,100.0,100.0
+Random,43,Balanced Random Forest,c17,91.66666666666666,94.44444444444444
+Random,43,Balanced Random Forest,c1908,76.49456521739131,70.65217391304348
+Random,43,Balanced Random Forest,c2670,100.0,100.0
+Random,43,Balanced Random Forest,c3540,100.0,100.0
+Random,43,Balanced Random Forest,c432,100.0,100.0
+Random,43,Balanced Random Forest,c499,100.0,100.0
+Random,43,Balanced Random Forest,c5315,100.0,100.0
+Random,43,Balanced Random Forest,c6288,80.97147950089126,79.0255496137849
+Random,43,Balanced Random Forest,c7552,100.0,100.0
+Random,43,Balanced Random Forest,c880,100.0,100.0
+Random,43,XGBoost,c17,90.83333333333333,97.77777777777777
+Random,43,XGBoost,c1908,82.69927536231883,89.4927536231884
+Random,43,XGBoost,c2670,100.0,100.0
+Random,43,XGBoost,c3540,100.0,100.0
+Random,43,XGBoost,c432,100.0,100.0
+Random,43,XGBoost,c499,100.0,100.0
+Random,43,XGBoost,c5315,100.0,100.0
+Random,43,XGBoost,c6288,84.22459893048129,88.77005347593582
+Random,43,XGBoost,c7552,100.0,100.0
+Random,43,XGBoost,c880,100.0,100.0
+Random,43,Isolation Forest,c17,75.0,100.0
+Random,43,Isolation Forest,c1908,75.0,66.66666666666666
+Random,43,Isolation Forest,c2670,90.32608695652173,100.0
+Random,43,Isolation Forest,c3540,99.91319444444444,100.0
+Random,43,Isolation Forest,c432,26.02040816326531,1.3605442176870748
+Random,43,Isolation Forest,c499,99.85795454545455,100.0
+Random,43,Isolation Forest,c5315,100.0,100.0
+Random,43,Isolation Forest,c6288,75.0,66.66666666666666
+Random,43,Isolation Forest,c7552,98.26732673267327,99.17491749174917
+Random,43,Isolation Forest,c880,96.92192192192192,95.8958958958959
+Random,43,OCSVM,c17,75.0,100.0
+Random,43,OCSVM,c1908,74.72826086956522,67.21014492753623
+Random,43,OCSVM,c2670,98.58695652173914,100.0
+Random,43,OCSVM,c3540,97.82986111111111,98.90046296296296
+Random,43,OCSVM,c432,97.27891156462584,97.73242630385488
+Random,43,OCSVM,c499,98.01136363636364,100.0
+Random,43,OCSVM,c5315,98.3974358974359,100.0
+Random,43,OCSVM,c6288,75.0445632798574,67.79560308972073
+Random,43,OCSVM,c7552,99.0924092409241,100.0
+Random,43,OCSVM,c880,98.61111111111111,100.0
+Random,43,PCA-OCSVM,c17,75.0,100.0
+Random,43,PCA-OCSVM,c1908,74.72826086956522,67.21014492753623
+Random,43,PCA-OCSVM,c2670,98.58695652173914,100.0
+Random,43,PCA-OCSVM,c3540,95.00868055555556,95.08101851851852
+Random,43,PCA-OCSVM,c432,95.70578231292517,95.578231292517
+Random,43,PCA-OCSVM,c499,98.01136363636364,100.0
+Random,43,PCA-OCSVM,c5315,98.4375,100.0
+Random,43,PCA-OCSVM,c6288,75.0445632798574,67.79560308972073
+Random,43,PCA-OCSVM,c7552,99.00990099009901,99.8899889988999
+Random,43,PCA-OCSVM,c880,98.61111111111111,100.0
+Random,43,Autoencoder,c17,50.0,33.33333333333333
+Random,43,Autoencoder,c1908,75.0,66.66666666666666
+Random,43,Autoencoder,c2670,100.0,100.0
+Random,43,Autoencoder,c3540,100.0,100.0
+Random,43,Autoencoder,c432,100.0,100.0
+Random,43,Autoencoder,c499,100.0,100.0
+Random,43,Autoencoder,c5315,100.0,100.0
+Random,43,Autoencoder,c6288,75.0,66.66666666666666
+Random,43,Autoencoder,c7552,100.0,100.0
+Random,43,Autoencoder,c880,88.28828828828829,100.0
+Random,44,Linear SVM,c17,50.0,33.33333333333333
+Random,44,Linear SVM,c1908,76.00877192982456,85.84795321637428
+Random,44,Linear SVM,c2670,100.0,100.0
+Random,44,Linear SVM,c3540,99.66996699669967,99.72497249724972
+Random,44,Linear SVM,c432,99.86559139784946,99.94026284348865
+Random,44,Linear SVM,c499,100.0,100.0
+Random,44,Linear SVM,c5315,100.0,100.0
+Random,44,Linear SVM,c6288,76.59313725490196,69.6078431372549
+Random,44,Linear SVM,c7552,99.8730964467005,100.0
+Random,44,Linear SVM,c880,99.77231329690346,99.69641772920461
+Random,44,Random Forest,c17,88.33333333333333,93.33333333333333
+Random,44,Random Forest,c1908,79.73684210526316,85.90643274853801
+Random,44,Random Forest,c2670,100.0,100.0
+Random,44,Random Forest,c3540,100.0,100.0
+Random,44,Random Forest,c432,100.0,100.0
+Random,44,Random Forest,c499,100.0,100.0
+Random,44,Random Forest,c5315,100.0,100.0
+Random,44,Random Forest,c6288,84.43627450980392,89.10675381263616
+Random,44,Random Forest,c7552,100.0,100.0
+Random,44,Random Forest,c880,100.0,100.0
+Random,44,Balanced Random Forest,c17,91.66666666666666,88.88888888888889
+Random,44,Balanced Random Forest,c1908,76.2280701754386,70.58479532163743
+Random,44,Balanced Random Forest,c2670,100.0,100.0
+Random,44,Balanced Random Forest,c3540,100.0,100.0
+Random,44,Balanced Random Forest,c432,100.0,100.0
+Random,44,Balanced Random Forest,c499,100.0,100.0
+Random,44,Balanced Random Forest,c5315,100.0,100.0
+Random,44,Balanced Random Forest,c6288,82.06699346405229,79.95642701525054
+Random,44,Balanced Random Forest,c7552,100.0,100.0
+Random,44,Balanced Random Forest,c880,100.0,100.0
+Random,44,XGBoost,c17,86.66666666666667,93.33333333333333
+Random,44,XGBoost,c1908,81.88596491228071,87.83625730994153
+Random,44,XGBoost,c2670,100.0,100.0
+Random,44,XGBoost,c3540,100.0,100.0
+Random,44,XGBoost,c432,100.0,100.0
+Random,44,XGBoost,c499,100.0,100.0
+Random,44,XGBoost,c5315,100.0,100.0
+Random,44,XGBoost,c6288,84.9673202614379,89.86928104575163
+Random,44,XGBoost,c7552,100.0,100.0
+Random,44,XGBoost,c880,100.0,100.0
+Random,44,Isolation Forest,c17,75.0,100.0
+Random,44,Isolation Forest,c1908,75.0,66.66666666666666
+Random,44,Isolation Forest,c2670,96.08333333333333,100.0
+Random,44,Isolation Forest,c3540,99.79372937293729,100.0
+Random,44,Isolation Forest,c432,46.46057347670251,28.61409796893668
+Random,44,Isolation Forest,c499,99.89406779661016,100.0
+Random,44,Isolation Forest,c5315,99.55065359477125,100.0
+Random,44,Isolation Forest,c6288,75.0,66.7755991285403
+Random,44,Isolation Forest,c7552,95.30456852791879,99.77439368302312
+Random,44,Isolation Forest,c880,98.95264116575592,98.6642380085003
+Random,44,OCSVM,c17,75.0,100.0
+Random,44,OCSVM,c1908,74.60526315789474,67.13450292397661
+Random,44,OCSVM,c2670,99.16666666666667,100.0
+Random,44,OCSVM,c3540,98.34983498349835,99.22992299229924
+Random,44,OCSVM,c432,95.74372759856631,96.11708482676224
+Random,44,OCSVM,c499,98.9406779661017,100.0
+Random,44,OCSVM,c5315,99.26470588235294,100.0
+Random,44,OCSVM,c6288,75.5718954248366,69.22657952069716
+Random,44,OCSVM,c7552,99.23857868020305,100.0
+Random,44,OCSVM,c880,98.63387978142076,100.0
+Random,44,PCA-OCSVM,c17,75.0,100.0
+Random,44,PCA-OCSVM,c1908,74.60526315789474,67.13450292397661
+Random,44,PCA-OCSVM,c2670,99.16666666666667,100.0
+Random,44,PCA-OCSVM,c3540,96.03960396039604,96.20462046204621
+Random,44,PCA-OCSVM,c432,94.08602150537635,93.9068100358423
+Random,44,PCA-OCSVM,c499,98.9406779661017,100.0
+Random,44,PCA-OCSVM,c5315,99.26470588235294,100.0
+Random,44,PCA-OCSVM,c6288,75.61274509803921,69.22657952069716
+Random,44,PCA-OCSVM,c7552,99.11167512690355,99.83079526226734
+Random,44,PCA-OCSVM,c880,98.63387978142076,100.0
+Random,44,Autoencoder,c17,60.0,46.666666666666664
+Random,44,Autoencoder,c1908,75.0,66.66666666666666
+Random,44,Autoencoder,c2670,100.0,100.0
+Random,44,Autoencoder,c3540,100.0,100.0
+Random,44,Autoencoder,c432,100.0,100.0
+Random,44,Autoencoder,c499,100.0,100.0
+Random,44,Autoencoder,c5315,100.0,100.0
+Random,44,Autoencoder,c6288,75.0,66.66666666666666
+Random,44,Autoencoder,c7552,100.0,100.0
+Random,44,Autoencoder,c880,87.93260473588343,100.0
+Random,45,Linear SVM,c17,49.074074074074076,38.2716049382716
+Random,45,Linear SVM,c1908,75.6872852233677,73.3676975945017
+Random,45,Linear SVM,c2670,99.9599358974359,100.0
+Random,45,Linear SVM,c3540,99.63570127504553,100.0
+Random,45,Linear SVM,c432,99.91830065359477,100.0
+Random,45,Linear SVM,c499,100.0,100.0
+Random,45,Linear SVM,c5315,100.0,100.0
+Random,45,Linear SVM,c6288,76.75879396984925,69.68174204355108
+Random,45,Linear SVM,c7552,99.72741433021807,99.63655244029076
+Random,45,Linear SVM,c880,100.0,100.0
+Random,45,Random Forest,c17,92.5925925925926,95.06172839506173
+Random,45,Random Forest,c1908,79.5103092783505,85.16609392898053
+Random,45,Random Forest,c2670,100.0,100.0
+Random,45,Random Forest,c3540,100.0,100.0
+Random,45,Random Forest,c432,100.0,100.0
+Random,45,Random Forest,c499,100.0,100.0
+Random,45,Random Forest,c5315,100.0,100.0
+Random,45,Random Forest,c6288,84.2964824120603,89.1680625348967
+Random,45,Random Forest,c7552,100.0,100.0
+Random,45,Random Forest,c880,100.0,100.0
+Random,45,Balanced Random Forest,c17,93.51851851851852,93.82716049382715
+Random,45,Balanced Random Forest,c1908,75.77319587628865,69.64490263459335
+Random,45,Balanced Random Forest,c2670,100.0,100.0
+Random,45,Balanced Random Forest,c3540,100.0,100.0
+Random,45,Balanced Random Forest,c432,100.0,100.0
+Random,45,Balanced Random Forest,c499,100.0,100.0
+Random,45,Balanced Random Forest,c5315,100.0,100.0
+Random,45,Balanced Random Forest,c6288,82.83082077051927,81.46286990508096
+Random,45,Balanced Random Forest,c7552,100.0,100.0
+Random,45,Balanced Random Forest,c880,100.0,100.0
+Random,45,XGBoost,c17,90.74074074074075,95.06172839506173
+Random,45,XGBoost,c1908,82.77491408934708,87.57159221076746
+Random,45,XGBoost,c2670,100.0,100.0
+Random,45,XGBoost,c3540,100.0,100.0
+Random,45,XGBoost,c432,100.0,100.0
+Random,45,XGBoost,c499,100.0,100.0
+Random,45,XGBoost,c5315,100.0,100.0
+Random,45,XGBoost,c6288,85.46901172529313,90.28475711892797
+Random,45,XGBoost,c7552,100.0,100.0
+Random,45,XGBoost,c880,100.0,100.0
+Random,45,Isolation Forest,c17,75.0,100.0
+Random,45,Isolation Forest,c1908,75.0,66.66666666666666
+Random,45,Isolation Forest,c2670,91.06570512820514,100.0
+Random,45,Isolation Forest,c3540,100.0,100.0
+Random,45,Isolation Forest,c432,27.573529411764707,3.431372549019608
+Random,45,Isolation Forest,c499,100.0,100.0
+Random,45,Isolation Forest,c5315,98.68618618618619,100.0
+Random,45,Isolation Forest,c6288,75.04187604690117,66.72250139586822
+Random,45,Isolation Forest,c7552,98.79283489096574,98.49428868120457
+Random,45,Isolation Forest,c880,81.25,75.0
+Random,45,OCSVM,c17,75.0,100.0
+Random,45,OCSVM,c1908,75.0,67.92668957617411
+Random,45,OCSVM,c2670,98.19711538461539,100.0
+Random,45,OCSVM,c3540,97.81420765027322,98.9678202792957
+Random,45,OCSVM,c432,97.05882352941177,96.67755991285402
+Random,45,OCSVM,c499,99.4298245614035,100.0
+Random,45,OCSVM,c5315,98.57357357357357,100.0
+Random,45,OCSVM,c6288,75.33500837520938,69.29089893914015
+Random,45,OCSVM,c7552,97.93613707165109,100.0
+Random,45,OCSVM,c880,98.8677536231884,100.0
+Random,45,PCA-OCSVM,c17,75.0,100.0
+Random,45,PCA-OCSVM,c1908,75.0,67.92668957617411
+Random,45,PCA-OCSVM,c2670,98.19711538461539,100.0
+Random,45,PCA-OCSVM,c3540,95.26411657559198,95.56769884638737
+Random,45,PCA-OCSVM,c432,94.8937908496732,93.79084967320262
+Random,45,PCA-OCSVM,c499,99.4298245614035,100.0
+Random,45,PCA-OCSVM,c5315,98.57357357357357,100.0
+Random,45,PCA-OCSVM,c6288,75.33500837520938,69.29089893914015
+Random,45,PCA-OCSVM,c7552,97.89719626168224,99.94807892004154
+Random,45,PCA-OCSVM,c880,98.8677536231884,100.0
+Random,45,Autoencoder,c17,54.629629629629626,40.74074074074074
+Random,45,Autoencoder,c1908,75.0,66.66666666666666
+Random,45,Autoencoder,c2670,100.0,100.0
+Random,45,Autoencoder,c3540,100.0,100.0
+Random,45,Autoencoder,c432,100.0,100.0
+Random,45,Autoencoder,c499,100.0,100.0
+Random,45,Autoencoder,c5315,100.0,100.0
+Random,45,Autoencoder,c6288,75.0,66.66666666666666
+Random,45,Autoencoder,c7552,100.0,100.0
+Random,45,Autoencoder,c880,87.99818840579711,100.0
+Random,46,Linear SVM,c17,76.38888888888889,96.29629629629629
+Random,46,Linear SVM,c1908,76.2719298245614,72.92397660818713
+Random,46,Linear SVM,c2670,99.67948717948718,100.0
+Random,46,Linear SVM,c3540,99.89270386266095,100.0
+Random,46,Linear SVM,c432,99.95567375886525,99.94089834515366
+Random,46,Linear SVM,c499,100.0,100.0
+Random,46,Linear SVM,c5315,100.0,100.0
+Random,46,Linear SVM,c6288,79.79559748427673,95.85953878406708
+Random,46,Linear SVM,c7552,99.90583804143127,99.87445072190835
+Random,46,Linear SVM,c880,100.0,100.0
+Random,46,Random Forest,c17,98.61111111111111,100.0
+Random,46,Random Forest,c1908,79.25438596491227,85.6140350877193
+Random,46,Random Forest,c2670,100.0,100.0
+Random,46,Random Forest,c3540,100.0,100.0
+Random,46,Random Forest,c432,100.0,100.0
+Random,46,Random Forest,c499,100.0,100.0
+Random,46,Random Forest,c5315,100.0,100.0
+Random,46,Random Forest,c6288,83.4119496855346,85.90146750524109
+Random,46,Random Forest,c7552,100.0,100.0
+Random,46,Random Forest,c880,100.0,100.0
+Random,46,Balanced Random Forest,c17,100.0,100.0
+Random,46,Balanced Random Forest,c1908,76.18421052631578,70.17543859649122
+Random,46,Balanced Random Forest,c2670,100.0,100.0
+Random,46,Balanced Random Forest,c3540,100.0,100.0
+Random,46,Balanced Random Forest,c432,100.0,100.0
+Random,46,Balanced Random Forest,c499,100.0,100.0
+Random,46,Balanced Random Forest,c5315,100.0,100.0
+Random,46,Balanced Random Forest,c6288,80.6996855345912,77.41090146750524
+Random,46,Balanced Random Forest,c7552,100.0,100.0
+Random,46,Balanced Random Forest,c880,100.0,100.0
+Random,46,XGBoost,c17,95.83333333333334,100.0
+Random,46,XGBoost,c1908,82.06140350877193,88.30409356725146
+Random,46,XGBoost,c2670,100.0,100.0
+Random,46,XGBoost,c3540,100.0,100.0
+Random,46,XGBoost,c432,100.0,100.0
+Random,46,XGBoost,c499,100.0,100.0
+Random,46,XGBoost,c5315,100.0,100.0
+Random,46,XGBoost,c6288,84.59119496855347,88.83647798742138
+Random,46,XGBoost,c7552,100.0,100.0
+Random,46,XGBoost,c880,100.0,100.0
+Random,46,Isolation Forest,c17,75.0,100.0
+Random,46,Isolation Forest,c1908,75.0,66.66666666666666
+Random,46,Isolation Forest,c2670,94.23076923076923,100.0
+Random,46,Isolation Forest,c3540,99.85693848354794,100.0
+Random,46,Isolation Forest,c432,39.84929078014184,19.79905437352246
+Random,46,Isolation Forest,c499,100.0,100.0
+Random,46,Isolation Forest,c5315,97.9059829059829,100.0
+Random,46,Isolation Forest,c6288,75.35377358490565,68.39622641509435
+Random,46,Isolation Forest,c7552,99.19962335216572,100.0
+Random,46,Isolation Forest,c880,94.32006633499171,92.48203427307905
+Random,46,OCSVM,c17,75.0,100.0
+Random,46,OCSVM,c1908,74.91228070175438,67.30994152046783
+Random,46,OCSVM,c2670,98.4775641025641,100.0
+Random,46,OCSVM,c3540,98.24749642346208,98.52169766332857
+Random,46,OCSVM,c432,97.20744680851064,97.3404255319149
+Random,46,OCSVM,c499,99.45008460236888,100.0
+Random,46,OCSVM,c5315,98.37606837606837,100.0
+Random,46,OCSVM,c6288,75.70754716981132,69.33962264150944
+Random,46,OCSVM,c7552,99.15254237288136,100.0
+Random,46,OCSVM,c880,98.92205638474294,100.0
+Random,46,PCA-OCSVM,c17,75.0,100.0
+Random,46,PCA-OCSVM,c1908,74.91228070175438,67.30994152046783
+Random,46,PCA-OCSVM,c2670,98.5176282051282,100.0
+Random,46,PCA-OCSVM,c3540,95.77968526466381,95.23128278493085
+Random,46,PCA-OCSVM,c432,95.74468085106383,95.39007092198581
+Random,46,PCA-OCSVM,c499,99.45008460236888,100.0
+Random,46,PCA-OCSVM,c5315,98.37606837606837,100.0
+Random,46,PCA-OCSVM,c6288,75.70754716981132,69.33962264150944
+Random,46,PCA-OCSVM,c7552,99.01129943502825,99.81167608286252
+Random,46,PCA-OCSVM,c880,98.92205638474294,100.0
+Random,46,Autoencoder,c17,55.55555555555556,44.44444444444444
+Random,46,Autoencoder,c1908,75.0,66.66666666666666
+Random,46,Autoencoder,c2670,100.0,100.0
+Random,46,Autoencoder,c3540,100.0,100.0
+Random,46,Autoencoder,c432,100.0,100.0
+Random,46,Autoencoder,c499,100.0,100.0
+Random,46,Autoencoder,c5315,100.0,100.0
+Random,46,Autoencoder,c6288,75.0,66.66666666666666
+Random,46,Autoencoder,c7552,100.0,100.0
+Random,46,Autoencoder,c880,88.22553897180762,100.0
+Random,47,Linear SVM,c17,73.61111111111111,81.48148148148148
+Random,47,Linear SVM,c1908,74.12935323383084,79.49143173023771
+Random,47,Linear SVM,c2670,99.7895622895623,100.0
+Random,47,Linear SVM,c3540,99.8006379585327,100.0
+Random,47,Linear SVM,c432,99.73544973544973,99.64726631393297
+Random,47,Linear SVM,c499,99.81804949053857,100.0
+Random,47,Linear SVM,c5315,99.91273996509598,100.0
+Random,47,Linear SVM,c6288,79.65686274509804,77.8322440087146
+Random,47,Linear SVM,c7552,99.68805704099822,100.0
+Random,47,Linear SVM,c880,100.0,100.0
+Random,47,Random Forest,c17,97.22222222222221,98.14814814814815
+Random,47,Random Forest,c1908,79.76782752902156,85.62741846323935
+Random,47,Random Forest,c2670,100.0,100.0
+Random,47,Random Forest,c3540,100.0,100.0
+Random,47,Random Forest,c432,100.0,100.0
+Random,47,Random Forest,c499,100.0,100.0
+Random,47,Random Forest,c5315,100.0,100.0
+Random,47,Random Forest,c6288,83.45588235294117,86.22004357298475
+Random,47,Random Forest,c7552,100.0,100.0
+Random,47,Random Forest,c880,100.0,100.0
+Random,47,Balanced Random Forest,c17,98.61111111111111,98.14814814814815
+Random,47,Balanced Random Forest,c1908,76.28524046434494,69.98341625207297
+Random,47,Balanced Random Forest,c2670,100.0,100.0
+Random,47,Balanced Random Forest,c3540,100.0,100.0
+Random,47,Balanced Random Forest,c432,100.0,100.0
+Random,47,Balanced Random Forest,c499,100.0,100.0
+Random,47,Balanced Random Forest,c5315,100.0,100.0
+Random,47,Balanced Random Forest,c6288,81.12745098039215,78.75816993464052
+Random,47,Balanced Random Forest,c7552,100.0,100.0
+Random,47,Balanced Random Forest,c880,100.0,100.0
+Random,47,XGBoost,c17,91.66666666666666,98.14814814814815
+Random,47,XGBoost,c1908,81.4262023217247,87.67274737423992
+Random,47,XGBoost,c2670,100.0,100.0
+Random,47,XGBoost,c3540,100.0,100.0
+Random,47,XGBoost,c432,100.0,100.0
+Random,47,XGBoost,c499,100.0,100.0
+Random,47,XGBoost,c5315,100.0,100.0
+Random,47,XGBoost,c6288,84.88562091503267,89.2156862745098
+Random,47,XGBoost,c7552,100.0,100.0
+Random,47,XGBoost,c880,100.0,100.0
+Random,47,Isolation Forest,c17,75.0,100.0
+Random,47,Isolation Forest,c1908,75.0,66.66666666666666
+Random,47,Isolation Forest,c2670,91.58249158249158,100.0
+Random,47,Isolation Forest,c3540,99.96012759170654,100.0
+Random,47,Isolation Forest,c432,56.305114638447975,41.7989417989418
+Random,47,Isolation Forest,c499,99.490538573508,100.0
+Random,47,Isolation Forest,c5315,99.60732984293193,100.0
+Random,47,Isolation Forest,c6288,75.0,66.66666666666666
+Random,47,Isolation Forest,c7552,99.06417112299465,99.34640522875817
+Random,47,Isolation Forest,c880,99.74093264248705,99.94242947610823
+Random,47,OCSVM,c17,75.0,100.0
+Random,47,OCSVM,c1908,74.87562189054727,67.10889994472085
+Random,47,OCSVM,c2670,98.44276094276094,100.0
+Random,47,OCSVM,c3540,97.92663476874003,98.45826687931951
+Random,47,OCSVM,c432,96.82539682539682,97.06055261610817
+Random,47,OCSVM,c499,99.45414847161572,100.0
+Random,47,OCSVM,c5315,98.73472949389179,100.0
+Random,47,OCSVM,c6288,75.40849673202614,69.71677559912854
+Random,47,OCSVM,c7552,98.79679144385027,100.0
+Random,47,OCSVM,c880,99.05008635578584,100.0
+Random,47,PCA-OCSVM,c17,75.0,100.0
+Random,47,PCA-OCSVM,c1908,74.87562189054727,67.10889994472085
+Random,47,PCA-OCSVM,c2670,98.44276094276094,100.0
+Random,47,PCA-OCSVM,c3540,95.53429027113238,95.26847421584263
+Random,47,PCA-OCSVM,c432,95.1058201058201,94.76778365667255
+Random,47,PCA-OCSVM,c499,99.45414847161572,100.0
+Random,47,PCA-OCSVM,c5315,98.73472949389179,100.0
+Random,47,PCA-OCSVM,c6288,75.44934640522875,69.77124183006535
+Random,47,PCA-OCSVM,c7552,98.84135472370767,100.0
+Random,47,PCA-OCSVM,c880,99.05008635578584,100.0
+Random,47,Autoencoder,c17,55.55555555555556,42.592592592592595
+Random,47,Autoencoder,c1908,75.0,66.66666666666666
+Random,47,Autoencoder,c2670,100.0,100.0
+Random,47,Autoencoder,c3540,100.0,100.0
+Random,47,Autoencoder,c432,100.0,100.0
+Random,47,Autoencoder,c499,100.0,100.0
+Random,47,Autoencoder,c5315,100.0,100.0
+Random,47,Autoencoder,c6288,75.0,66.66666666666666
+Random,47,Autoencoder,c7552,100.0,100.0
+Random,47,Autoencoder,c880,86.70120898100173,100.0

@@ -1,0 +1,25 @@
+{
+  "python": "3.12.9",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "processor": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46,
+    47
+  ],
+  "split": "group",
+  "cpu_cores_physical": 6,
+  "cpu_threads": 12,
+  "ram_gb": 7.3,
+  "gpu": "no NVIDIA GPU detected (none used)",
+  "numpy": "2.4.6",
+  "pandas": "2.2.3",
+  "sklearn": "1.9.0",
+  "scipy": "1.15.2",
+  "xgboost": "3.3.0",
+  "tensorflow": "2.21.0",
+  "chipwhisperer": "6.0.0"
+}

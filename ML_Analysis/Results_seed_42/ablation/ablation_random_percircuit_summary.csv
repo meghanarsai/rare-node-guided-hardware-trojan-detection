@@ -1,0 +1,161 @@
+model,circuit,vectors,acc
+Autoencoder,c17,Random,57.99 +/- 7.66
+Autoencoder,c17,Rare-node-guided,56.68 +/- 7.09
+Autoencoder,c1908,Random,75.0 +/- 0.0
+Autoencoder,c1908,Rare-node-guided,75.0 +/- 0.0
+Autoencoder,c2670,Random,100.0 +/- 0.0
+Autoencoder,c2670,Rare-node-guided,100.0 +/- 0.0
+Autoencoder,c3540,Random,100.0 +/- 0.0
+Autoencoder,c3540,Rare-node-guided,100.0 +/- 0.0
+Autoencoder,c432,Random,100.0 +/- 0.0
+Autoencoder,c432,Rare-node-guided,100.0 +/- 0.0
+Autoencoder,c499,Random,100.0 +/- 0.0
+Autoencoder,c499,Rare-node-guided,100.0 +/- 0.0
+Autoencoder,c5315,Random,100.0 +/- 0.0
+Autoencoder,c5315,Rare-node-guided,100.0 +/- 0.0
+Autoencoder,c6288,Random,75.0 +/- 0.0
+Autoencoder,c6288,Rare-node-guided,75.0 +/- 0.0
+Autoencoder,c7552,Random,100.0 +/- 0.0
+Autoencoder,c7552,Rare-node-guided,100.0 +/- 0.0
+Autoencoder,c880,Random,88.02 +/- 0.74
+Autoencoder,c880,Rare-node-guided,88.7 +/- 0.84
+Balanced Random Forest,c17,Random,94.52 +/- 3.8
+Balanced Random Forest,c17,Rare-node-guided,96.84 +/- 2.82
+Balanced Random Forest,c1908,Random,76.14 +/- 0.26
+Balanced Random Forest,c1908,Rare-node-guided,93.85 +/- 0.57
+Balanced Random Forest,c2670,Random,100.0 +/- 0.0
+Balanced Random Forest,c2670,Rare-node-guided,100.0 +/- 0.0
+Balanced Random Forest,c3540,Random,100.0 +/- 0.0
+Balanced Random Forest,c3540,Rare-node-guided,100.0 +/- 0.0
+Balanced Random Forest,c432,Random,100.0 +/- 0.0
+Balanced Random Forest,c432,Rare-node-guided,100.0 +/- 0.0
+Balanced Random Forest,c499,Random,100.0 +/- 0.0
+Balanced Random Forest,c499,Rare-node-guided,100.0 +/- 0.0
+Balanced Random Forest,c5315,Random,100.0 +/- 0.0
+Balanced Random Forest,c5315,Rare-node-guided,100.0 +/- 0.0
+Balanced Random Forest,c6288,Random,81.67 +/- 0.85
+Balanced Random Forest,c6288,Rare-node-guided,91.06 +/- 0.68
+Balanced Random Forest,c7552,Random,100.0 +/- 0.0
+Balanced Random Forest,c7552,Rare-node-guided,100.0 +/- 0.0
+Balanced Random Forest,c880,Random,100.0 +/- 0.0
+Balanced Random Forest,c880,Rare-node-guided,100.0 +/- 0.0
+Isolation Forest,c17,Random,75.0 +/- 0.0
+Isolation Forest,c17,Rare-node-guided,75.0 +/- 0.0
+Isolation Forest,c1908,Random,75.0 +/- 0.0
+Isolation Forest,c1908,Rare-node-guided,75.0 +/- 0.0
+Isolation Forest,c2670,Random,92.73 +/- 2.17
+Isolation Forest,c2670,Rare-node-guided,94.13 +/- 2.43
+Isolation Forest,c3540,Random,99.91 +/- 0.08
+Isolation Forest,c3540,Rare-node-guided,99.9 +/- 0.15
+Isolation Forest,c432,Random,39.23 +/- 11.44
+Isolation Forest,c432,Rare-node-guided,100.0 +/- 0.0
+Isolation Forest,c499,Random,99.85 +/- 0.19
+Isolation Forest,c499,Rare-node-guided,99.94 +/- 0.16
+Isolation Forest,c5315,Random,98.75 +/- 1.23
+Isolation Forest,c5315,Rare-node-guided,98.46 +/- 1.64
+Isolation Forest,c6288,Random,75.07 +/- 0.14
+Isolation Forest,c6288,Rare-node-guided,75.05 +/- 0.1
+Isolation Forest,c7552,Random,98.27 +/- 1.49
+Isolation Forest,c7552,Rare-node-guided,96.84 +/- 2.04
+Isolation Forest,c880,Random,94.63 +/- 6.83
+Isolation Forest,c880,Rare-node-guided,98.28 +/- 3.02
+Linear SVM,c17,Random,63.3 +/- 12.78
+Linear SVM,c17,Rare-node-guided,61.23 +/- 3.39
+Linear SVM,c1908,Random,75.35 +/- 0.79
+Linear SVM,c1908,Rare-node-guided,96.46 +/- 1.59
+Linear SVM,c2670,Random,99.89 +/- 0.13
+Linear SVM,c2670,Rare-node-guided,99.96 +/- 0.07
+Linear SVM,c3540,Random,99.8 +/- 0.13
+Linear SVM,c3540,Rare-node-guided,99.91 +/- 0.08
+Linear SVM,c432,Random,99.8 +/- 0.13
+Linear SVM,c432,Rare-node-guided,99.97 +/- 0.04
+Linear SVM,c499,Random,99.97 +/- 0.07
+Linear SVM,c499,Rare-node-guided,99.98 +/- 0.04
+Linear SVM,c5315,Random,99.87 +/- 0.29
+Linear SVM,c5315,Rare-node-guided,99.96 +/- 0.06
+Linear SVM,c6288,Random,78.57 +/- 1.48
+Linear SVM,c6288,Rare-node-guided,84.32 +/- 4.09
+Linear SVM,c7552,Random,99.82 +/- 0.12
+Linear SVM,c7552,Rare-node-guided,99.93 +/- 0.1
+Linear SVM,c880,Random,99.92 +/- 0.09
+Linear SVM,c880,Rare-node-guided,99.85 +/- 0.1
+OCSVM,c17,Random,75.0 +/- 0.0
+OCSVM,c17,Rare-node-guided,75.0 +/- 0.0
+OCSVM,c1908,Random,74.8 +/- 0.16
+OCSVM,c1908,Rare-node-guided,74.72 +/- 0.15
+OCSVM,c2670,Random,98.61 +/- 0.33
+OCSVM,c2670,Rare-node-guided,98.35 +/- 0.55
+OCSVM,c3540,Random,97.97 +/- 0.28
+OCSVM,c3540,Rare-node-guided,97.93 +/- 0.37
+OCSVM,c432,Random,96.9 +/- 0.59
+OCSVM,c432,Rare-node-guided,99.22 +/- 0.25
+OCSVM,c499,Random,99.05 +/- 0.56
+OCSVM,c499,Rare-node-guided,98.56 +/- 0.4
+OCSVM,c5315,Random,98.61 +/- 0.36
+OCSVM,c5315,Rare-node-guided,98.51 +/- 0.4
+OCSVM,c6288,Random,75.42 +/- 0.23
+OCSVM,c6288,Rare-node-guided,75.96 +/- 0.24
+OCSVM,c7552,Random,98.82 +/- 0.48
+OCSVM,c7552,Rare-node-guided,98.33 +/- 0.2
+OCSVM,c880,Random,98.75 +/- 0.24
+OCSVM,c880,Rare-node-guided,98.73 +/- 0.24
+PCA-OCSVM,c17,Random,75.0 +/- 0.0
+PCA-OCSVM,c17,Rare-node-guided,75.0 +/- 0.0
+PCA-OCSVM,c1908,Random,74.8 +/- 0.16
+PCA-OCSVM,c1908,Rare-node-guided,74.7 +/- 0.14
+PCA-OCSVM,c2670,Random,98.62 +/- 0.33
+PCA-OCSVM,c2670,Rare-node-guided,98.37 +/- 0.52
+PCA-OCSVM,c3540,Random,95.55 +/- 0.37
+PCA-OCSVM,c3540,Rare-node-guided,95.24 +/- 0.62
+PCA-OCSVM,c432,Random,95.28 +/- 0.75
+PCA-OCSVM,c432,Rare-node-guided,99.22 +/- 0.25
+PCA-OCSVM,c499,Random,99.05 +/- 0.56
+PCA-OCSVM,c499,Rare-node-guided,98.57 +/- 0.39
+PCA-OCSVM,c5315,Random,98.62 +/- 0.35
+PCA-OCSVM,c5315,Rare-node-guided,98.51 +/- 0.39
+PCA-OCSVM,c6288,Random,75.43 +/- 0.23
+PCA-OCSVM,c6288,Rare-node-guided,75.95 +/- 0.24
+PCA-OCSVM,c7552,Random,98.76 +/- 0.45
+PCA-OCSVM,c7552,Rare-node-guided,98.34 +/- 0.22
+PCA-OCSVM,c880,Random,98.76 +/- 0.22
+PCA-OCSVM,c880,Rare-node-guided,98.74 +/- 0.24
+Random Forest,c17,Random,93.19 +/- 3.95
+Random Forest,c17,Rare-node-guided,96.96 +/- 2.66
+Random Forest,c1908,Random,79.49 +/- 0.47
+Random Forest,c1908,Rare-node-guided,98.69 +/- 0.21
+Random Forest,c2670,Random,100.0 +/- 0.0
+Random Forest,c2670,Rare-node-guided,100.0 +/- 0.0
+Random Forest,c3540,Random,100.0 +/- 0.0
+Random Forest,c3540,Rare-node-guided,100.0 +/- 0.0
+Random Forest,c432,Random,100.0 +/- 0.0
+Random Forest,c432,Rare-node-guided,100.0 +/- 0.0
+Random Forest,c499,Random,100.0 +/- 0.0
+Random Forest,c499,Rare-node-guided,100.0 +/- 0.0
+Random Forest,c5315,Random,100.0 +/- 0.0
+Random Forest,c5315,Rare-node-guided,100.0 +/- 0.0
+Random Forest,c6288,Random,83.86 +/- 0.92
+Random Forest,c6288,Rare-node-guided,91.92 +/- 0.68
+Random Forest,c7552,Random,100.0 +/- 0.0
+Random Forest,c7552,Rare-node-guided,100.0 +/- 0.0
+Random Forest,c880,Random,100.0 +/- 0.0
+Random Forest,c880,Rare-node-guided,100.0 +/- 0.0
+XGBoost,c17,Random,90.93 +/- 2.97
+XGBoost,c17,Rare-node-guided,99.1 +/- 1.14
+XGBoost,c1908,Random,82.06 +/- 0.57
+XGBoost,c1908,Rare-node-guided,99.56 +/- 0.2
+XGBoost,c2670,Random,100.0 +/- 0.0
+XGBoost,c2670,Rare-node-guided,100.0 +/- 0.0
+XGBoost,c3540,Random,100.0 +/- 0.0
+XGBoost,c3540,Rare-node-guided,100.0 +/- 0.0
+XGBoost,c432,Random,100.0 +/- 0.0
+XGBoost,c432,Rare-node-guided,100.0 +/- 0.0
+XGBoost,c499,Random,100.0 +/- 0.0
+XGBoost,c499,Rare-node-guided,100.0 +/- 0.0
+XGBoost,c5315,Random,100.0 +/- 0.0
+XGBoost,c5315,Rare-node-guided,100.0 +/- 0.0
+XGBoost,c6288,Random,85.06 +/- 0.7
+XGBoost,c6288,Rare-node-guided,93.17 +/- 0.48
+XGBoost,c7552,Random,100.0 +/- 0.0
+XGBoost,c7552,Rare-node-guided,100.0 +/- 0.0
+XGBoost,c880,Random,100.0 +/- 0.0
+XGBoost,c880,Rare-node-guided,100.0 +/- 0.0

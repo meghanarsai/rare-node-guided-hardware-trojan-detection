@@ -1,0 +1,33 @@
+model,bits,mean,std
+Autoencoder,3.0,1.852,4.536
+Autoencoder,4.0,100.0,0.0
+Autoencoder,5.0,100.0,0.0
+Autoencoder,6.0,80.0,0.947
+Balanced Random Forest,3.0,95.309,6.048
+Balanced Random Forest,4.0,100.0,0.0
+Balanced Random Forest,5.0,100.0,0.0
+Balanced Random Forest,6.0,94.707,0.44
+Isolation Forest,3.0,100.0,0.0
+Isolation Forest,4.0,98.537,2.828
+Isolation Forest,5.0,100.0,0.0
+Isolation Forest,6.0,80.194,0.804
+Linear SVM,3.0,16.049,20.644
+Linear SVM,4.0,99.944,0.057
+Linear SVM,5.0,100.0,0.0
+Linear SVM,6.0,91.27,6.116
+OCSVM,3.0,100.0,0.0
+OCSVM,4.0,100.0,0.0
+OCSVM,5.0,100.0,0.0
+OCSVM,6.0,81.925,0.58
+PCA-OCSVM,3.0,100.0,0.0
+PCA-OCSVM,4.0,100.0,0.0
+PCA-OCSVM,5.0,100.0,0.0
+PCA-OCSVM,6.0,81.914,0.591
+Random Forest,3.0,96.42,4.576
+Random Forest,4.0,100.0,0.0
+Random Forest,5.0,100.0,0.0
+Random Forest,6.0,96.334,0.295
+XGBoost,3.0,98.272,2.837
+XGBoost,4.0,100.0,0.0
+XGBoost,5.0,100.0,0.0
+XGBoost,6.0,97.101,0.351
