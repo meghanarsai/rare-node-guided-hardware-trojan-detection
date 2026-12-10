@@ -95,12 +95,17 @@ It keeps 3 of the 20 repetitions of every input vector (random seed 42) and writ
    (rare-set size r, trigger sizes, top-M triggers, payload rule, `trojan_library.py`).
 
 ### D. Capture new traces (ChipWhisperer-Lite required)
-1. Flash a `.hex` file from `Firmware Files/cXXX/`. To rebuild from source, compile the `.c` file with the
+1. Install ChipWhisperer ([installation guide](https://chipwhisperer.readthedocs.io); source code at
+   [newaetech/chipwhisperer](https://github.com/newaetech/chipwhisperer)).
+   Copy `Firmware Files/cXXX/` to `<chipwhisperer>/firmware/mcu/cXXX/` and put the notebooks next to the
+   `firmware/` folder, because they build and flash the firmware from `../firmware/mcu/cXXX`
+   (`make PLATFORM=CWLITEXMEGA CRYPTO_TARGET=NONE SS_VER=SS_VER_2_1`).
+2. Flash a `.hex` file from `Firmware Files/cXXX/`. To rebuild from source, compile the `.c` file with the
    ChipWhisperer firmware framework (`simpleserial`, `hal`) using the supplied `Makefile` (target `CWLITEXMEGA`).
-2. Run the circuit's notebook in `Notebooks/cXXX/`.
+3. Run the circuit's notebook in `Notebooks/cXXX/`.
    Acquisition settings: target clock 7.38 MHz, ADC 29.54 MS/s (4x clock), gain 24.8 dB,
    rising-edge trigger, 2,000 samples per trace, 20 repetitions per input vector.
-3. The notebooks write `cXXX_*_traces.npy` and `cXXX_ml_*_dataset.csv`.
+4. The notebooks write `cXXX_*_traces.npy` and `cXXX_ml_*_dataset.csv`.
 
 ## Experimental environment
 
