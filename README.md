@@ -32,32 +32,27 @@ Each CSV contains one row per measurement with columns `s0 ... s1999` (the 2,000
 
 ## Repository structure
 
-```
-benchmarks/                  ISCAS'85 gate-level Verilog netlists (cXXX.v)
-sim_files/                   Python simulators generated from the netlists (cXXX_sim.py)
-Random Vectors/              100,000 random input vectors per circuit (seed 42); c17 uses all 32 vectors
-Rare Nodes/                  Activation probability of every node (cXXX_rare_nodes.csv); the r lowest form the rare set
-Coverage Report and Coverage Vectors/
-                             Coverage-score report and the top-1,000 selected vectors per circuit
-trojan_library.py            Trojan types used to build the variants
-HT_Variants/                 Trojan triggers, payloads and variants per circuit
-                             (cXXX_recommended_triggers.csv, cXXX_recommended_payloads.csv, cXXX_ht_variants.csv)
-Firmware Files/              ChipWhisperer firmware per circuit: cXXX_main.c, cXXX_ht*_main.c, matching .hex files, Makefile
-IO/                          Inputs sent to the board and outputs read back (cXXX_*_inputs.npy / _outputs.npy)
-Notebooks/                   Trace-capture notebooks per circuit
-                               cXXX_ht, cXXX_ht1, cXXX_ht2 : Trojan variants
-                               cXXX_htf                    : Trojan-free (golden) design
-Dataset_Reduced/             Create_100k_Subset.ipynb - builds the reduced datasets from the original ones
-ML_Analysis/                 Machine-learning evaluation and ablations
-  ht_ml_eval.ipynb           All eight models, grouped 80:20 split, seeds 42-47 (main results)
-  random_capture.ipynb       Captures traces for random input vectors (baseline)
-  random_vs_guided_ml.ipynb  Rare-node-guided vs random vectors
-  Ablation.ipynb             Ablations (K, PCA components, trigger size, Trojan type, variants)
-  Results_seed_42/           Result tables, figures and environment file produced by the notebooks
-ver_py_conv.ipynb, verilog_to_python_sim.py   Verilog netlist -> Python simulator
-verilog_eval.ipynb, verilog_to_eval.py        Verilog netlist -> evaluation code
-ver-to-c-seq.py                               Verilog netlist -> C code for the target
-```
+| Folder / file | Contents |
+|---|---|
+| `benchmarks/` | ISCAS'85 gate-level Verilog netlists (`cXXX.v`) |
+| `sim_files/` | Python simulators generated from the netlists (`cXXX_sim.py`) |
+| `Random Vectors/` | 100,000 random input vectors per circuit (seed 42); c17 uses all 32 vectors |
+| `Rare Nodes/` | Activation probability of every node (`cXXX_rare_nodes.csv`); the r lowest form the rare set |
+| `Coverage Report and Coverage Vectors/` | Coverage-score report and the top-1,000 selected vectors per circuit |
+| `trojan_library.py` | Trojan types used to build the variants |
+| `HT_Variants/` | Trojan triggers, payloads and variants per circuit (`cXXX_recommended_triggers.csv`, `cXXX_recommended_payloads.csv`, `cXXX_ht_variants.csv`) |
+| `Firmware Files/` | ChipWhisperer firmware per circuit: `cXXX_main.c`, `cXXX_ht*_main.c`, matching `.hex` files, `Makefile` |
+| `IO/` | Inputs sent to the board and outputs read back (`cXXX_*_inputs.npy`, `cXXX_*_outputs.npy`) |
+| `Notebooks/` | Trace-capture notebooks per circuit: `cXXX_ht`, `cXXX_ht1`, `cXXX_ht2` (Trojan variants) and `cXXX_htf` (Trojan-free design) |
+| `Dataset_Reduced/` | `Create_100k_Subset.ipynb`, which builds the reduced datasets from the original ones |
+| `ML_Analysis/ht_ml_eval.ipynb` | All eight models, grouped 80:20 split, seeds 42–47 (main results) |
+| `ML_Analysis/random_capture.ipynb` | Captures traces for random input vectors (baseline) |
+| `ML_Analysis/random_vs_guided_ml.ipynb` | Rare-node-guided vs random vectors |
+| `ML_Analysis/Ablation.ipynb` | Ablations (K, PCA components, trigger size, Trojan type, variants) |
+| `ML_Analysis/Results_seed_42/` | Result tables, figures and environment file produced by the notebooks |
+| `ver_py_conv.ipynb`, `verilog_to_python_sim.py` | Verilog netlist to Python simulator |
+| `verilog_eval.ipynb`, `verilog_to_eval.py` | Verilog netlist to evaluation code |
+| `ver-to-c-seq.py` | Verilog netlist to C code for the target |
 
 ## Pipeline
 
@@ -65,7 +60,7 @@ ver-to-c-seq.py                               Verilog netlist -> C code for the 
 |---|---|---|
 | 1 | Convert each Verilog netlist to a simulator, evaluation code and C code | `ver_py_conv.ipynb`, `verilog_eval.ipynb`, `ver-to-c-seq.py` |
 | 2 | Generate 100,000 random vectors, compute node activation probabilities (Eq. 9) and the rare set | `Random Vectors/`, `Rare Nodes/` |
-| 3 | Score the vectors with the coverage score (Eq. 10) and keep the top K = 1,000 | `Coverage Report and Coverage Vectors/` |
+| 3 | Score the vectors with the coverage score and keep the top K = 1,000 | `Coverage Report and Coverage Vectors/` |
 | 4 | Generate Trojan triggers, payloads and variants (Algorithm 2) | `trojan_library.py`, `HT_Variants/` |
 | 5 | Build and flash the firmware for the golden design and the Trojan variants | `Firmware Files/` |
 | 6 | Capture power traces (each vector applied 20 times) | `Notebooks/cXXX/` |
