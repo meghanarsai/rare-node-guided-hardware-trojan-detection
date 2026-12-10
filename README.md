@@ -110,7 +110,7 @@ It keeps 3 of the 20 repetitions of every input vector (random seed 42) and writ
 ## Experimental environment
 
 Python 3.12.9, NumPy 2.4.6, pandas 2.2.3, scikit-learn 1.9.0, SciPy 1.15.2, XGBoost 3.3.0, TensorFlow 2.21.0.
-CPU, RAM and seeds are stored in `ML_Analysis/Results_seed_42/group/environment.json`. No GPU was used.
+CPU, RAM and seeds are stored in `ML_Analysis/Results_seed_42/group/environment.json`.
 Trace acquisition: ChipWhisperer-Lite with an XMEGA target.
 
 ## License
