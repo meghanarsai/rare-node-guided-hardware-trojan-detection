@@ -4,12 +4,22 @@
 Source code, experimental scripts and reproducibility resources for the paper
 **"An Automated Rare-Node-Guided Side-Channel Framework for Hardware Trojan Detection"**.
 
-The framework takes a gate-level ISCAS'85 netlist and automatically
-1. converts it to a Python simulator, evaluation code and target C code,
-2. selects test vectors that toggle rare nodes (rare-node coverage score),
-3. inserts Hardware Trojans (trigger + payload) at rare nodes,
-4. captures power traces on a ChipWhisperer-Lite (XMEGA target), and
-5. trains supervised and unsupervised ML detectors on the traces.
+The framework provides a set of scripts and Jupyter notebooks to process
+gate-level ISCAS'85 Verilog netlists. The conversion and subsequent
+experimental steps are performed through individual scripts and notebooks:
+
+1. Converts the Verilog netlist into a Python simulator using
+   `ver_py_conv.ipynb` and `verilog_to_python_sim.py`.
+2. Generates evaluation code using `verilog_eval.ipynb` and
+   `verilog_to_eval.py`.
+3. Generates target C code using `ver-to-c-seq.py`.
+4. Generates random input vectors and computes node activation probabilities.
+5. Selects test vectors using the rare-node coverage score.
+6. Generates Hardware Trojan triggers, payloads, and circuit variants.
+7. Builds and captures power traces using the ChipWhisperer-Lite
+   with an XMEGA target.
+8. Trains supervised and unsupervised machine-learning detectors
+   using the captured power traces.
 
 Ten circuits are used: c17, c432, c499, c880, c1908, c2670, c3540, c5315, c6288, c7552.
 Each circuit has a Trojan-free version (`orig`) and three Trojan-inserted versions (`ht`, `ht1`, `ht2`).
@@ -18,7 +28,9 @@ Each circuit has a Trojan-free version (`orig`) and three Trojan-inserted versio
 
 The power traces and the machine-learning datasets are too large for GitHub:
 
-**Zenodo: https://doi.org/10.5281/zenodo.XXXXXXX**  *(replace with your DOI)*
+Zenodo: https://doi.org/10.5281/zenodo.25046759 (ML_Datasets_Reduced)
+
+Zenodo: https://doi.org/10.5281/zenodo.25065172 (ML_Datasets_Random)
 
 | Zenodo file | Contents | Used by |
 |---|---|---|
