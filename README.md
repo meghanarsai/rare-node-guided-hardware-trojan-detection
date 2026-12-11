@@ -24,7 +24,7 @@ The power traces and the machine-learning datasets are too large for GitHub:
 |---|---|---|
 | `ML_Datasets_Reduced.zip` | 40 CSV files, 108,384 samples x 2,000 features (3 of 20 repetitions per input vector) | `ML_Analysis/ht_ml_eval.ipynb`, `Ablation.ipynb`, `random_vs_guided_ml.ipynb` |
 | `ML_Datasets_Random.zip` | Reduced datasets captured with random input vectors (baseline) | `ML_Analysis/random_vs_guided_ml.ipynb` |
-| `ML_Datasets.zip` | 40 original CSV files, 20,000 samples per file (20 repetitions per input vector) | `Dataset_Reduced/Create_100k_Subset.ipynb` |
+
 
 
 File names are `cXXX_ml_dataset.csv` (Trojan-free), `cXXX_ml_ht_dataset.csv`, `cXXX_ml_ht1_dataset.csv`, `cXXX_ml_ht2_dataset.csv`.
